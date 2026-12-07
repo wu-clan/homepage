@@ -452,13 +452,13 @@
       "deployments_url": "https://api.github.com/repos/wu-clan/homepage/deployments",
       "created_at": "2024-09-04T11:27:39Z",
       "updated_at": "2026-11-28T23:39:45Z",
-      "pushed_at": "2026-12-05T05:57:02Z",
+      "pushed_at": "2026-12-06T05:45:19Z",
       "git_url": "git://github.com/wu-clan/homepage.git",
       "ssh_url": "git@github.com:wu-clan/homepage.git",
       "clone_url": "https://github.com/wu-clan/homepage.git",
       "svn_url": "https://github.com/wu-clan/homepage",
       "homepage": "https://wu-clan.github.io/homepage/",
-      "size": 1907,
+      "size": 1909,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "HTML",
@@ -3479,7 +3479,7 @@
       "releases_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/releases{/id}",
       "deployments_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/deployments",
       "created_at": "2023-04-07T05:21:11Z",
-      "updated_at": "2026-12-04T12:28:38Z",
+      "updated_at": "2026-12-07T02:49:10Z",
       "pushed_at": "2026-11-29T05:48:08Z",
       "git_url": "git://github.com/fastapi-practices/fastapi-best-architecture.git",
       "ssh_url": "git@github.com:fastapi-practices/fastapi-best-architecture.git",
@@ -3487,8 +3487,8 @@
       "svn_url": "https://github.com/fastapi-practices/fastapi-best-architecture",
       "homepage": "https://docs.fba.wu-clan.cc",
       "size": 31484,
-      "stargazers_count": 2634,
-      "watchers_count": 2634,
+      "stargazers_count": 2637,
+      "watchers_count": 2637,
       "language": "Python",
       "has_issues": true,
       "has_projects": false,
@@ -3524,7 +3524,7 @@
       "visibility": "public",
       "forks": 393,
       "open_issues": 10,
-      "watchers": 2634,
+      "watchers": 2637,
       "default_branch": "master",
       "permissions": {
         "admin": false,
@@ -7717,7 +7717,7 @@
           "releases_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/releases{/id}",
           "deployments_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/deployments",
           "created_at": "2023-04-07T05:21:11Z",
-          "updated_at": "2026-12-04T12:28:38Z",
+          "updated_at": "2026-12-07T02:49:10Z",
           "pushed_at": "2026-11-29T05:48:08Z",
           "git_url": "git://github.com/fastapi-practices/fastapi-best-architecture.git",
           "ssh_url": "git@github.com:fastapi-practices/fastapi-best-architecture.git",
@@ -7725,8 +7725,8 @@
           "svn_url": "https://github.com/fastapi-practices/fastapi-best-architecture",
           "homepage": "https://docs.fba.wu-clan.cc",
           "size": 31484,
-          "stargazers_count": 2634,
-          "watchers_count": 2634,
+          "stargazers_count": 2637,
+          "watchers_count": 2637,
           "language": "Python",
           "has_issues": true,
           "has_projects": false,
@@ -7762,7 +7762,7 @@
           "visibility": "public",
           "forks": 393,
           "open_issues": 10,
-          "watchers": 2634,
+          "watchers": 2637,
           "default_branch": "master",
           "permissions": {
             "admin": false,
@@ -11972,7 +11972,7 @@
           "has_wiki": false,
           "has_pages": false,
           "has_discussions": false,
-          "forks_count": 16,
+          "forks_count": 15,
           "mirror_url": null,
           "archived": false,
           "disabled": false,
@@ -11991,7 +11991,7 @@
           "pull_request_creation_policy": "all",
           "topics": [],
           "visibility": "public",
-          "forks": 16,
+          "forks": 15,
           "open_issues": 7,
           "watchers": 81,
           "default_branch": "main",
@@ -12476,6 +12476,39 @@
     }
   ],
   "ev": [
+    {
+      "id": "29311874692",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1455110455,
+        "name": "fastapi-practices/ai_buddy_billing",
+        "url": "https://api.github.com/repos/fastapi-practices/ai_buddy_billing"
+      },
+      "payload": {
+        "repository_id": 1455110455,
+        "push_id": 53122842039,
+        "ref": "refs/heads/master",
+        "head": "e9f8f771005f2b4eb6f7d724cca0aaa3cc6b22fd",
+        "before": "f44772b1f5f9d6f7646ab99873c92b4d87eaccc4"
+      },
+      "public": true,
+      "created_at": "2026-12-04T09:57:16Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
     {
       "id": "28822902775",
       "type": "PushEvent",
@@ -13907,40 +13940,7 @@
         "url": "https://api.github.com/orgs/fastapi-practices",
         "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
       }
-    },
-    {
-      "id": "27430867368",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1345785947,
-        "name": "fastapi-practices/ai_buddy",
-        "url": "https://api.github.com/repos/fastapi-practices/ai_buddy"
-      },
-      "payload": {
-        "repository_id": 1345785947,
-        "push_id": 50374298576,
-        "ref": "refs/heads/master",
-        "head": "b83b8c50bd08f333374e28d594c78622930baeb0",
-        "before": "5b1cfdc41f747eb13dfb5a523e32950e1e6ea582"
-      },
-      "public": true,
-      "created_at": "2026-11-15T08:28:08Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
     }
   ],
-  "updated_at": "2026-12-06T05:45:16.899Z"
+  "updated_at": "2026-12-07T06:07:21.847Z"
 }
