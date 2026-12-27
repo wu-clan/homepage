@@ -36,6 +36,128 @@
   },
   "uR": [
     {
+      "id": 475792797,
+      "node_id": "R_kgDOHFwFnQ",
+      "name": "httpfpt",
+      "full_name": "wu-clan/httpfpt",
+      "private": false,
+      "owner": {
+        "login": "wu-clan",
+        "id": 52145145,
+        "node_id": "MDQ6VXNlcjUyMTQ1MTQ1",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "html_url": "https://github.com/wu-clan",
+        "followers_url": "https://api.github.com/users/wu-clan/followers",
+        "following_url": "https://api.github.com/users/wu-clan/following{/other_user}",
+        "gists_url": "https://api.github.com/users/wu-clan/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/wu-clan/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/wu-clan/subscriptions",
+        "organizations_url": "https://api.github.com/users/wu-clan/orgs",
+        "repos_url": "https://api.github.com/users/wu-clan/repos",
+        "events_url": "https://api.github.com/users/wu-clan/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/wu-clan/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/wu-clan/httpfpt",
+      "description": "python3 + pytest + parametrize + requests / httpx + yaml + allure + redis + mysql + pydantic + log + 飞书 / 钉钉 /企微/ 邮箱通知... 低代码数据驱动接口自动化测试框架",
+      "fork": false,
+      "url": "https://api.github.com/repos/wu-clan/httpfpt",
+      "forks_url": "https://api.github.com/repos/wu-clan/httpfpt/forks",
+      "keys_url": "https://api.github.com/repos/wu-clan/httpfpt/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/wu-clan/httpfpt/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/wu-clan/httpfpt/teams",
+      "hooks_url": "https://api.github.com/repos/wu-clan/httpfpt/hooks",
+      "issue_events_url": "https://api.github.com/repos/wu-clan/httpfpt/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/wu-clan/httpfpt/events",
+      "assignees_url": "https://api.github.com/repos/wu-clan/httpfpt/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/wu-clan/httpfpt/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/wu-clan/httpfpt/tags",
+      "blobs_url": "https://api.github.com/repos/wu-clan/httpfpt/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/wu-clan/httpfpt/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/wu-clan/httpfpt/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/wu-clan/httpfpt/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/wu-clan/httpfpt/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/wu-clan/httpfpt/languages",
+      "stargazers_url": "https://api.github.com/repos/wu-clan/httpfpt/stargazers",
+      "contributors_url": "https://api.github.com/repos/wu-clan/httpfpt/contributors",
+      "subscribers_url": "https://api.github.com/repos/wu-clan/httpfpt/subscribers",
+      "subscription_url": "https://api.github.com/repos/wu-clan/httpfpt/subscription",
+      "commits_url": "https://api.github.com/repos/wu-clan/httpfpt/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/wu-clan/httpfpt/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/wu-clan/httpfpt/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/wu-clan/httpfpt/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/wu-clan/httpfpt/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/wu-clan/httpfpt/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/wu-clan/httpfpt/merges",
+      "archive_url": "https://api.github.com/repos/wu-clan/httpfpt/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/wu-clan/httpfpt/downloads",
+      "issues_url": "https://api.github.com/repos/wu-clan/httpfpt/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/wu-clan/httpfpt/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/wu-clan/httpfpt/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/wu-clan/httpfpt/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/wu-clan/httpfpt/labels{/name}",
+      "releases_url": "https://api.github.com/repos/wu-clan/httpfpt/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/wu-clan/httpfpt/deployments",
+      "created_at": "2022-03-30T08:42:42Z",
+      "updated_at": "2026-12-26T13:41:50Z",
+      "pushed_at": "2026-07-16T03:42:31Z",
+      "git_url": "git://github.com/wu-clan/httpfpt.git",
+      "ssh_url": "git@github.com:wu-clan/httpfpt.git",
+      "clone_url": "https://github.com/wu-clan/httpfpt.git",
+      "svn_url": "https://github.com/wu-clan/httpfpt",
+      "homepage": "https://wu-clan.github.io/httpfpt_docs/",
+      "size": 1232,
+      "stargazers_count": 160,
+      "watchers_count": 160,
+      "language": "Python",
+      "has_issues": true,
+      "has_projects": false,
+      "has_downloads": false,
+      "has_wiki": false,
+      "has_pages": false,
+      "has_discussions": true,
+      "forks_count": 30,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 4,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [
+        "apiautotest",
+        "autotest-framework",
+        "parametrize",
+        "pytest",
+        "testing"
+      ],
+      "visibility": "public",
+      "forks": 30,
+      "open_issues": 4,
+      "watchers": 160,
+      "default_branch": "master",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
+    {
       "id": 1211151732,
       "node_id": "R_kgDOSDC1dA",
       "name": "skills",
@@ -268,128 +390,6 @@
       }
     },
     {
-      "id": 475792797,
-      "node_id": "R_kgDOHFwFnQ",
-      "name": "httpfpt",
-      "full_name": "wu-clan/httpfpt",
-      "private": false,
-      "owner": {
-        "login": "wu-clan",
-        "id": 52145145,
-        "node_id": "MDQ6VXNlcjUyMTQ1MTQ1",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "html_url": "https://github.com/wu-clan",
-        "followers_url": "https://api.github.com/users/wu-clan/followers",
-        "following_url": "https://api.github.com/users/wu-clan/following{/other_user}",
-        "gists_url": "https://api.github.com/users/wu-clan/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/wu-clan/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/wu-clan/subscriptions",
-        "organizations_url": "https://api.github.com/users/wu-clan/orgs",
-        "repos_url": "https://api.github.com/users/wu-clan/repos",
-        "events_url": "https://api.github.com/users/wu-clan/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/wu-clan/received_events",
-        "type": "User",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "html_url": "https://github.com/wu-clan/httpfpt",
-      "description": "python3 + pytest + parametrize + requests / httpx + yaml + allure + redis + mysql + pydantic + log + 飞书 / 钉钉 /企微/ 邮箱通知... 低代码数据驱动接口自动化测试框架",
-      "fork": false,
-      "url": "https://api.github.com/repos/wu-clan/httpfpt",
-      "forks_url": "https://api.github.com/repos/wu-clan/httpfpt/forks",
-      "keys_url": "https://api.github.com/repos/wu-clan/httpfpt/keys{/key_id}",
-      "collaborators_url": "https://api.github.com/repos/wu-clan/httpfpt/collaborators{/collaborator}",
-      "teams_url": "https://api.github.com/repos/wu-clan/httpfpt/teams",
-      "hooks_url": "https://api.github.com/repos/wu-clan/httpfpt/hooks",
-      "issue_events_url": "https://api.github.com/repos/wu-clan/httpfpt/issues/events{/number}",
-      "events_url": "https://api.github.com/repos/wu-clan/httpfpt/events",
-      "assignees_url": "https://api.github.com/repos/wu-clan/httpfpt/assignees{/user}",
-      "branches_url": "https://api.github.com/repos/wu-clan/httpfpt/branches{/branch}",
-      "tags_url": "https://api.github.com/repos/wu-clan/httpfpt/tags",
-      "blobs_url": "https://api.github.com/repos/wu-clan/httpfpt/git/blobs{/sha}",
-      "git_tags_url": "https://api.github.com/repos/wu-clan/httpfpt/git/tags{/sha}",
-      "git_refs_url": "https://api.github.com/repos/wu-clan/httpfpt/git/refs{/sha}",
-      "trees_url": "https://api.github.com/repos/wu-clan/httpfpt/git/trees{/sha}",
-      "statuses_url": "https://api.github.com/repos/wu-clan/httpfpt/statuses/{sha}",
-      "languages_url": "https://api.github.com/repos/wu-clan/httpfpt/languages",
-      "stargazers_url": "https://api.github.com/repos/wu-clan/httpfpt/stargazers",
-      "contributors_url": "https://api.github.com/repos/wu-clan/httpfpt/contributors",
-      "subscribers_url": "https://api.github.com/repos/wu-clan/httpfpt/subscribers",
-      "subscription_url": "https://api.github.com/repos/wu-clan/httpfpt/subscription",
-      "commits_url": "https://api.github.com/repos/wu-clan/httpfpt/commits{/sha}",
-      "git_commits_url": "https://api.github.com/repos/wu-clan/httpfpt/git/commits{/sha}",
-      "comments_url": "https://api.github.com/repos/wu-clan/httpfpt/comments{/number}",
-      "issue_comment_url": "https://api.github.com/repos/wu-clan/httpfpt/issues/comments{/number}",
-      "contents_url": "https://api.github.com/repos/wu-clan/httpfpt/contents/{+path}",
-      "compare_url": "https://api.github.com/repos/wu-clan/httpfpt/compare/{base}...{head}",
-      "merges_url": "https://api.github.com/repos/wu-clan/httpfpt/merges",
-      "archive_url": "https://api.github.com/repos/wu-clan/httpfpt/{archive_format}{/ref}",
-      "downloads_url": "https://api.github.com/repos/wu-clan/httpfpt/downloads",
-      "issues_url": "https://api.github.com/repos/wu-clan/httpfpt/issues{/number}",
-      "pulls_url": "https://api.github.com/repos/wu-clan/httpfpt/pulls{/number}",
-      "milestones_url": "https://api.github.com/repos/wu-clan/httpfpt/milestones{/number}",
-      "notifications_url": "https://api.github.com/repos/wu-clan/httpfpt/notifications{?since,all,participating}",
-      "labels_url": "https://api.github.com/repos/wu-clan/httpfpt/labels{/name}",
-      "releases_url": "https://api.github.com/repos/wu-clan/httpfpt/releases{/id}",
-      "deployments_url": "https://api.github.com/repos/wu-clan/httpfpt/deployments",
-      "created_at": "2022-03-30T08:42:42Z",
-      "updated_at": "2026-12-04T06:19:57Z",
-      "pushed_at": "2026-07-16T03:42:31Z",
-      "git_url": "git://github.com/wu-clan/httpfpt.git",
-      "ssh_url": "git@github.com:wu-clan/httpfpt.git",
-      "clone_url": "https://github.com/wu-clan/httpfpt.git",
-      "svn_url": "https://github.com/wu-clan/httpfpt",
-      "homepage": "https://wu-clan.github.io/httpfpt_docs/",
-      "size": 1232,
-      "stargazers_count": 161,
-      "watchers_count": 161,
-      "language": "Python",
-      "has_issues": true,
-      "has_projects": false,
-      "has_downloads": false,
-      "has_wiki": false,
-      "has_pages": false,
-      "has_discussions": true,
-      "forks_count": 30,
-      "mirror_url": null,
-      "archived": false,
-      "disabled": false,
-      "open_issues_count": 4,
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit",
-        "node_id": "MDc6TGljZW5zZTEz"
-      },
-      "allow_forking": true,
-      "is_template": false,
-      "web_commit_signoff_required": false,
-      "has_pull_requests": true,
-      "pull_request_creation_policy": "all",
-      "topics": [
-        "apiautotest",
-        "autotest-framework",
-        "parametrize",
-        "pytest",
-        "testing"
-      ],
-      "visibility": "public",
-      "forks": 30,
-      "open_issues": 4,
-      "watchers": 161,
-      "default_branch": "master",
-      "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
-      }
-    },
-    {
       "id": 949794611,
       "node_id": "R_kgDOOJy3Mw",
       "name": "ip2loc",
@@ -574,7 +574,7 @@
       "deployments_url": "https://api.github.com/repos/wu-clan/homepage/deployments",
       "created_at": "2024-09-04T11:27:39Z",
       "updated_at": "2026-11-28T23:39:45Z",
-      "pushed_at": "2026-12-25T04:36:08Z",
+      "pushed_at": "2026-12-26T04:32:40Z",
       "git_url": "git://github.com/wu-clan/homepage.git",
       "ssh_url": "git@github.com:wu-clan/homepage.git",
       "clone_url": "https://github.com/wu-clan/homepage.git",
@@ -3595,16 +3595,16 @@
       "releases_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/releases{/id}",
       "deployments_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/deployments",
       "created_at": "2023-04-07T05:21:11Z",
-      "updated_at": "2026-12-25T10:01:27Z",
-      "pushed_at": "2026-12-25T14:29:54Z",
+      "updated_at": "2026-12-26T07:04:12Z",
+      "pushed_at": "2026-12-26T05:02:48Z",
       "git_url": "git://github.com/fastapi-practices/fastapi-best-architecture.git",
       "ssh_url": "git@github.com:fastapi-practices/fastapi-best-architecture.git",
       "clone_url": "https://github.com/fastapi-practices/fastapi-best-architecture.git",
       "svn_url": "https://github.com/fastapi-practices/fastapi-best-architecture",
       "homepage": "https://docs.fba.wu-clan.cc",
-      "size": 31593,
-      "stargazers_count": 2653,
-      "watchers_count": 2653,
+      "size": 31850,
+      "stargazers_count": 2652,
+      "watchers_count": 2652,
       "language": "Python",
       "has_issues": true,
       "has_projects": false,
@@ -3640,7 +3640,7 @@
       "visibility": "public",
       "forks": 396,
       "open_issues": 10,
-      "watchers": 2653,
+      "watchers": 2652,
       "default_branch": "master",
       "permissions": {
         "admin": false,
@@ -3841,13 +3841,13 @@
       "deployments_url": "https://api.github.com/repos/fastapi-practices/fba-buddy/deployments",
       "created_at": "2026-08-25T07:10:36Z",
       "updated_at": "2026-12-22T01:32:23Z",
-      "pushed_at": "2026-12-12T05:16:25Z",
+      "pushed_at": "2026-12-26T04:32:48Z",
       "git_url": "git://github.com/fastapi-practices/fba-buddy.git",
       "ssh_url": "git@github.com:fastapi-practices/fba-buddy.git",
       "clone_url": "https://github.com/fastapi-practices/fba-buddy.git",
       "svn_url": "https://github.com/fastapi-practices/fba-buddy",
       "homepage": null,
-      "size": 4056,
+      "size": 4280,
       "stargazers_count": 6,
       "watchers_count": 6,
       "language": "TypeScript",
@@ -7830,16 +7830,16 @@
           "releases_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/releases{/id}",
           "deployments_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/deployments",
           "created_at": "2023-04-07T05:21:11Z",
-          "updated_at": "2026-12-25T10:01:27Z",
-          "pushed_at": "2026-12-25T14:29:54Z",
+          "updated_at": "2026-12-26T07:04:12Z",
+          "pushed_at": "2026-12-26T05:02:48Z",
           "git_url": "git://github.com/fastapi-practices/fastapi-best-architecture.git",
           "ssh_url": "git@github.com:fastapi-practices/fastapi-best-architecture.git",
           "clone_url": "https://github.com/fastapi-practices/fastapi-best-architecture.git",
           "svn_url": "https://github.com/fastapi-practices/fastapi-best-architecture",
           "homepage": "https://docs.fba.wu-clan.cc",
-          "size": 31593,
-          "stargazers_count": 2653,
-          "watchers_count": 2653,
+          "size": 31850,
+          "stargazers_count": 2652,
+          "watchers_count": 2652,
           "language": "Python",
           "has_issues": true,
           "has_projects": false,
@@ -7875,7 +7875,7 @@
           "visibility": "public",
           "forks": 396,
           "open_issues": 10,
-          "watchers": 2653,
+          "watchers": 2652,
           "default_branch": "master",
           "permissions": {
             "admin": false,
@@ -8076,13 +8076,13 @@
           "deployments_url": "https://api.github.com/repos/fastapi-practices/fba-buddy/deployments",
           "created_at": "2026-08-25T07:10:36Z",
           "updated_at": "2026-12-22T01:32:23Z",
-          "pushed_at": "2026-12-12T05:16:25Z",
+          "pushed_at": "2026-12-26T04:32:48Z",
           "git_url": "git://github.com/fastapi-practices/fba-buddy.git",
           "ssh_url": "git@github.com:fastapi-practices/fba-buddy.git",
           "clone_url": "https://github.com/fastapi-practices/fba-buddy.git",
           "svn_url": "https://github.com/fastapi-practices/fba-buddy",
           "homepage": null,
-          "size": 4056,
+          "size": 4280,
           "stargazers_count": 6,
           "watchers_count": 6,
           "language": "TypeScript",
@@ -11986,7 +11986,7 @@
         "is_verified": false,
         "has_organization_projects": true,
         "has_repository_projects": true,
-        "public_repos": 7,
+        "public_repos": 9,
         "public_gists": 0,
         "followers": 2,
         "following": 0,
@@ -11997,6 +11997,240 @@
         "type": "Organization"
       },
       "repos": [
+        {
+          "id": 1512533118,
+          "node_id": "R_kgDOWidsfg",
+          "name": "frametrail",
+          "full_name": "num-scope/frametrail",
+          "private": false,
+          "owner": {
+            "login": "num-scope",
+            "id": 292966555,
+            "node_id": "O_kgDOEXZQmw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/292966555?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/num-scope",
+            "html_url": "https://github.com/num-scope",
+            "followers_url": "https://api.github.com/users/num-scope/followers",
+            "following_url": "https://api.github.com/users/num-scope/following{/other_user}",
+            "gists_url": "https://api.github.com/users/num-scope/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/num-scope/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/num-scope/subscriptions",
+            "organizations_url": "https://api.github.com/users/num-scope/orgs",
+            "repos_url": "https://api.github.com/users/num-scope/repos",
+            "events_url": "https://api.github.com/users/num-scope/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/num-scope/received_events",
+            "type": "Organization",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "html_url": "https://github.com/num-scope/frametrail",
+          "description": "Offline multi-camera timelines, incremental media import and synchronized playback for Windows, Linux and macOS.",
+          "fork": false,
+          "url": "https://api.github.com/repos/num-scope/frametrail",
+          "forks_url": "https://api.github.com/repos/num-scope/frametrail/forks",
+          "keys_url": "https://api.github.com/repos/num-scope/frametrail/keys{/key_id}",
+          "collaborators_url": "https://api.github.com/repos/num-scope/frametrail/collaborators{/collaborator}",
+          "teams_url": "https://api.github.com/repos/num-scope/frametrail/teams",
+          "hooks_url": "https://api.github.com/repos/num-scope/frametrail/hooks",
+          "issue_events_url": "https://api.github.com/repos/num-scope/frametrail/issues/events{/number}",
+          "events_url": "https://api.github.com/repos/num-scope/frametrail/events",
+          "assignees_url": "https://api.github.com/repos/num-scope/frametrail/assignees{/user}",
+          "branches_url": "https://api.github.com/repos/num-scope/frametrail/branches{/branch}",
+          "tags_url": "https://api.github.com/repos/num-scope/frametrail/tags",
+          "blobs_url": "https://api.github.com/repos/num-scope/frametrail/git/blobs{/sha}",
+          "git_tags_url": "https://api.github.com/repos/num-scope/frametrail/git/tags{/sha}",
+          "git_refs_url": "https://api.github.com/repos/num-scope/frametrail/git/refs{/sha}",
+          "trees_url": "https://api.github.com/repos/num-scope/frametrail/git/trees{/sha}",
+          "statuses_url": "https://api.github.com/repos/num-scope/frametrail/statuses/{sha}",
+          "languages_url": "https://api.github.com/repos/num-scope/frametrail/languages",
+          "stargazers_url": "https://api.github.com/repos/num-scope/frametrail/stargazers",
+          "contributors_url": "https://api.github.com/repos/num-scope/frametrail/contributors",
+          "subscribers_url": "https://api.github.com/repos/num-scope/frametrail/subscribers",
+          "subscription_url": "https://api.github.com/repos/num-scope/frametrail/subscription",
+          "commits_url": "https://api.github.com/repos/num-scope/frametrail/commits{/sha}",
+          "git_commits_url": "https://api.github.com/repos/num-scope/frametrail/git/commits{/sha}",
+          "comments_url": "https://api.github.com/repos/num-scope/frametrail/comments{/number}",
+          "issue_comment_url": "https://api.github.com/repos/num-scope/frametrail/issues/comments{/number}",
+          "contents_url": "https://api.github.com/repos/num-scope/frametrail/contents/{+path}",
+          "compare_url": "https://api.github.com/repos/num-scope/frametrail/compare/{base}...{head}",
+          "merges_url": "https://api.github.com/repos/num-scope/frametrail/merges",
+          "archive_url": "https://api.github.com/repos/num-scope/frametrail/{archive_format}{/ref}",
+          "downloads_url": "https://api.github.com/repos/num-scope/frametrail/downloads",
+          "issues_url": "https://api.github.com/repos/num-scope/frametrail/issues{/number}",
+          "pulls_url": "https://api.github.com/repos/num-scope/frametrail/pulls{/number}",
+          "milestones_url": "https://api.github.com/repos/num-scope/frametrail/milestones{/number}",
+          "notifications_url": "https://api.github.com/repos/num-scope/frametrail/notifications{?since,all,participating}",
+          "labels_url": "https://api.github.com/repos/num-scope/frametrail/labels{/name}",
+          "releases_url": "https://api.github.com/repos/num-scope/frametrail/releases{/id}",
+          "deployments_url": "https://api.github.com/repos/num-scope/frametrail/deployments",
+          "created_at": "2026-12-26T12:51:38Z",
+          "updated_at": "2026-12-26T18:29:04Z",
+          "pushed_at": "2026-12-26T18:29:00Z",
+          "git_url": "git://github.com/num-scope/frametrail.git",
+          "ssh_url": "git@github.com:num-scope/frametrail.git",
+          "clone_url": "https://github.com/num-scope/frametrail.git",
+          "svn_url": "https://github.com/num-scope/frametrail",
+          "homepage": null,
+          "size": 2146,
+          "stargazers_count": 0,
+          "watchers_count": 0,
+          "language": "Go",
+          "has_issues": true,
+          "has_projects": true,
+          "has_downloads": false,
+          "has_wiki": false,
+          "has_pages": false,
+          "has_discussions": false,
+          "forks_count": 0,
+          "mirror_url": null,
+          "archived": false,
+          "disabled": false,
+          "open_issues_count": 0,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          },
+          "allow_forking": true,
+          "is_template": false,
+          "web_commit_signoff_required": false,
+          "has_pull_requests": true,
+          "pull_request_creation_policy": "all",
+          "topics": [],
+          "visibility": "public",
+          "forks": 0,
+          "open_issues": 0,
+          "watchers": 0,
+          "default_branch": "main",
+          "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+          },
+          "custom_properties": {}
+        },
+        {
+          "id": 1512533038,
+          "node_id": "R_kgDOWidsLg",
+          "name": "deskfold",
+          "full_name": "num-scope/deskfold",
+          "private": false,
+          "owner": {
+            "login": "num-scope",
+            "id": 292966555,
+            "node_id": "O_kgDOEXZQmw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/292966555?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/num-scope",
+            "html_url": "https://github.com/num-scope",
+            "followers_url": "https://api.github.com/users/num-scope/followers",
+            "following_url": "https://api.github.com/users/num-scope/following{/other_user}",
+            "gists_url": "https://api.github.com/users/num-scope/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/num-scope/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/num-scope/subscriptions",
+            "organizations_url": "https://api.github.com/users/num-scope/orgs",
+            "repos_url": "https://api.github.com/users/num-scope/repos",
+            "events_url": "https://api.github.com/users/num-scope/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/num-scope/received_events",
+            "type": "Organization",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "html_url": "https://github.com/num-scope/deskfold",
+          "description": "Workspace switching and local development service management for Windows, Linux and macOS.",
+          "fork": false,
+          "url": "https://api.github.com/repos/num-scope/deskfold",
+          "forks_url": "https://api.github.com/repos/num-scope/deskfold/forks",
+          "keys_url": "https://api.github.com/repos/num-scope/deskfold/keys{/key_id}",
+          "collaborators_url": "https://api.github.com/repos/num-scope/deskfold/collaborators{/collaborator}",
+          "teams_url": "https://api.github.com/repos/num-scope/deskfold/teams",
+          "hooks_url": "https://api.github.com/repos/num-scope/deskfold/hooks",
+          "issue_events_url": "https://api.github.com/repos/num-scope/deskfold/issues/events{/number}",
+          "events_url": "https://api.github.com/repos/num-scope/deskfold/events",
+          "assignees_url": "https://api.github.com/repos/num-scope/deskfold/assignees{/user}",
+          "branches_url": "https://api.github.com/repos/num-scope/deskfold/branches{/branch}",
+          "tags_url": "https://api.github.com/repos/num-scope/deskfold/tags",
+          "blobs_url": "https://api.github.com/repos/num-scope/deskfold/git/blobs{/sha}",
+          "git_tags_url": "https://api.github.com/repos/num-scope/deskfold/git/tags{/sha}",
+          "git_refs_url": "https://api.github.com/repos/num-scope/deskfold/git/refs{/sha}",
+          "trees_url": "https://api.github.com/repos/num-scope/deskfold/git/trees{/sha}",
+          "statuses_url": "https://api.github.com/repos/num-scope/deskfold/statuses/{sha}",
+          "languages_url": "https://api.github.com/repos/num-scope/deskfold/languages",
+          "stargazers_url": "https://api.github.com/repos/num-scope/deskfold/stargazers",
+          "contributors_url": "https://api.github.com/repos/num-scope/deskfold/contributors",
+          "subscribers_url": "https://api.github.com/repos/num-scope/deskfold/subscribers",
+          "subscription_url": "https://api.github.com/repos/num-scope/deskfold/subscription",
+          "commits_url": "https://api.github.com/repos/num-scope/deskfold/commits{/sha}",
+          "git_commits_url": "https://api.github.com/repos/num-scope/deskfold/git/commits{/sha}",
+          "comments_url": "https://api.github.com/repos/num-scope/deskfold/comments{/number}",
+          "issue_comment_url": "https://api.github.com/repos/num-scope/deskfold/issues/comments{/number}",
+          "contents_url": "https://api.github.com/repos/num-scope/deskfold/contents/{+path}",
+          "compare_url": "https://api.github.com/repos/num-scope/deskfold/compare/{base}...{head}",
+          "merges_url": "https://api.github.com/repos/num-scope/deskfold/merges",
+          "archive_url": "https://api.github.com/repos/num-scope/deskfold/{archive_format}{/ref}",
+          "downloads_url": "https://api.github.com/repos/num-scope/deskfold/downloads",
+          "issues_url": "https://api.github.com/repos/num-scope/deskfold/issues{/number}",
+          "pulls_url": "https://api.github.com/repos/num-scope/deskfold/pulls{/number}",
+          "milestones_url": "https://api.github.com/repos/num-scope/deskfold/milestones{/number}",
+          "notifications_url": "https://api.github.com/repos/num-scope/deskfold/notifications{?since,all,participating}",
+          "labels_url": "https://api.github.com/repos/num-scope/deskfold/labels{/name}",
+          "releases_url": "https://api.github.com/repos/num-scope/deskfold/releases{/id}",
+          "deployments_url": "https://api.github.com/repos/num-scope/deskfold/deployments",
+          "created_at": "2026-12-26T12:51:33Z",
+          "updated_at": "2026-12-26T17:28:28Z",
+          "pushed_at": "2026-12-26T18:07:18Z",
+          "git_url": "git://github.com/num-scope/deskfold.git",
+          "ssh_url": "git@github.com:num-scope/deskfold.git",
+          "clone_url": "https://github.com/num-scope/deskfold.git",
+          "svn_url": "https://github.com/num-scope/deskfold",
+          "homepage": null,
+          "size": 712,
+          "stargazers_count": 0,
+          "watchers_count": 0,
+          "language": "Go",
+          "has_issues": true,
+          "has_projects": true,
+          "has_downloads": false,
+          "has_wiki": false,
+          "has_pages": false,
+          "has_discussions": false,
+          "forks_count": 0,
+          "mirror_url": null,
+          "archived": false,
+          "disabled": false,
+          "open_issues_count": 0,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          },
+          "allow_forking": true,
+          "is_template": false,
+          "web_commit_signoff_required": false,
+          "has_pull_requests": true,
+          "pull_request_creation_policy": "all",
+          "topics": [],
+          "visibility": "public",
+          "forks": 0,
+          "open_issues": 0,
+          "watchers": 0,
+          "default_branch": "main",
+          "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+          },
+          "custom_properties": {}
+        },
         {
           "id": 1511190900,
           "node_id": "R_kgDOWhLxdA",
@@ -12820,6 +13054,361 @@
     }
   ],
   "ev": [
+    {
+      "id": "31394846838",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1345807646,
+        "name": "fastapi-practices/fba-buddy",
+        "url": "https://api.github.com/repos/fastapi-practices/fba-buddy"
+      },
+      "payload": {
+        "repository_id": 1345807646,
+        "push_id": 56722968253,
+        "ref": "refs/heads/master",
+        "head": "61f10422a07c99b544b0d108f91c0e0e5849bc31",
+        "before": "6a2f2a8055a5f6022733dff9797388b669b96da2"
+      },
+      "public": true,
+      "created_at": "2026-12-26T04:32:49Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "31385227710",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 624721291,
+        "name": "fastapi-practices/fastapi-best-architecture",
+        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
+      },
+      "payload": {
+        "repository_id": 624721291,
+        "push_id": 56528234138,
+        "ref": "refs/heads/master",
+        "head": "6736bf8a673af730c1423882b3c55af69d3830df",
+        "before": "7b69543ef171436f1b4acd77b4d162ea40195a9e"
+      },
+      "public": true,
+      "created_at": "2026-12-25T02:19:52Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "24973757910",
+      "type": "PublicEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1512533118,
+        "name": "num-scope/frametrail",
+        "url": "https://api.github.com/repos/num-scope/frametrail"
+      },
+      "payload": {},
+      "public": true,
+      "created_at": "2026-12-26T12:51:38Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "24973756358",
+      "type": "PublicEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1512533038,
+        "name": "num-scope/deskfold",
+        "url": "https://api.github.com/repos/num-scope/deskfold"
+      },
+      "payload": {},
+      "public": true,
+      "created_at": "2026-12-26T12:51:33Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "31378865491",
+      "type": "DeleteEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 909311482,
+        "name": "fastapi-practices/fastapi-best-architecture-ui",
+        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture-ui"
+      },
+      "payload": {
+        "ref": "fix/help-tooltip-wrapping",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/fix/help-tooltip-wrapping",
+        "pusher_type": "user"
+      },
+      "public": true,
+      "created_at": "2026-12-25T06:21:00Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "31376490159",
+      "type": "DeleteEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 624721291,
+        "name": "fastapi-practices/fastapi-best-architecture",
+        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
+      },
+      "payload": {
+        "ref": "fix/alembic-revision-1317",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/fix/alembic-revision-1317",
+        "pusher_type": "user"
+      },
+      "public": true,
+      "created_at": "2026-12-25T14:29:55Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "31363696711",
+      "type": "DeleteEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 624721291,
+        "name": "fastapi-practices/fastapi-best-architecture",
+        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
+      },
+      "payload": {
+        "ref": "bump",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/bump",
+        "pusher_type": "user"
+      },
+      "public": true,
+      "created_at": "2026-12-26T05:02:49Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "31355981061",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1288831745,
+        "name": "fastapi-practices/ai-buddy-group-ui",
+        "url": "https://api.github.com/repos/fastapi-practices/ai-buddy-group-ui"
+      },
+      "payload": {
+        "repository_id": 1288831745,
+        "push_id": 56537949474,
+        "ref": "refs/heads/master",
+        "head": "62ab162f276dbddb14e38272ce9aef203ee6449c",
+        "before": "025d786b5c1704658c47b8e8cfd4c5ceb0c4222d"
+      },
+      "public": true,
+      "created_at": "2026-12-25T03:36:20Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "24923745012",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 624721291,
+        "name": "fastapi-practices/fastapi-best-architecture",
+        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 1321,
+        "pull_request": {
+          "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/pulls/1321",
+          "id": 6058798590,
+          "number": 1321,
+          "head": {
+            "ref": "bump",
+            "sha": "2a7e144dfa89c6edcab9702028baba083078c600",
+            "repo": {
+              "id": 624721291,
+              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
+              "name": "fastapi-best-architecture"
+            }
+          },
+          "base": {
+            "ref": "master",
+            "sha": "6736bf8a673af730c1423882b3c55af69d3830df",
+            "repo": {
+              "id": 624721291,
+              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
+              "name": "fastapi-best-architecture"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-26T05:02:45Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "24923385063",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 624721291,
+        "name": "fastapi-practices/fastapi-best-architecture",
+        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 1321,
+        "pull_request": {
+          "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/pulls/1321",
+          "id": 6058798590,
+          "number": 1321,
+          "head": {
+            "ref": "bump",
+            "sha": "2a7e144dfa89c6edcab9702028baba083078c600",
+            "repo": {
+              "id": 624721291,
+              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
+              "name": "fastapi-best-architecture"
+            }
+          },
+          "base": {
+            "ref": "master",
+            "sha": "6736bf8a673af730c1423882b3c55af69d3830df",
+            "repo": {
+              "id": 624721291,
+              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
+              "name": "fastapi-best-architecture"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-26T04:56:48Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
     {
       "id": "31292615429",
       "type": "PushEvent",
@@ -13808,596 +14397,7 @@
         "url": "https://api.github.com/orgs/fastapi-practices",
         "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
       }
-    },
-    {
-      "id": "31117959388",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 855534641,
-        "name": "fastapi-practices/fastapi_best_architecture_docs",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi_best_architecture_docs"
-      },
-      "payload": {
-        "repository_id": 855534641,
-        "push_id": 56182264986,
-        "ref": "refs/heads/master",
-        "head": "f110683a6c16be50db36120101cfecd438a4ca46",
-        "before": "583da79acf478e323014c9381b6f4f934db9688b"
-      },
-      "public": true,
-      "created_at": "2026-12-23T12:07:41Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "31087207140",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 624721291,
-        "name": "fastapi-practices/fastapi-best-architecture",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
-      },
-      "payload": {
-        "repository_id": 624721291,
-        "push_id": 56095416308,
-        "ref": "refs/heads/master",
-        "head": "399590a844ed03a6890a7518386a51574c9c7bfb",
-        "before": "eb3c4224e1fd85d124f974615884498dea064019"
-      },
-      "public": true,
-      "created_at": "2026-12-23T02:21:20Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "31029039063",
-      "type": "CreateEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 624721291,
-        "name": "fastapi-practices/fastapi-best-architecture",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
-      },
-      "payload": {
-        "ref": "fix/alembic-revision-1317",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/fix/alembic-revision-1317",
-        "master_branch": "master",
-        "description": "Enterprise-level backend architecture solution with fastapi、sqlalchemy,、celery、pydantic、grafana、docker...",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-23T02:09:02Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "24507746565",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 624721291,
-        "name": "fastapi-practices/fastapi-best-architecture",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
-      },
-      "payload": {
-        "action": "closed",
-        "issue": {
-          "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317",
-          "repository_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
-          "labels_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317/labels{/name}",
-          "comments_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317/comments",
-          "events_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317/events",
-          "html_url": "https://github.com/fastapi-practices/fastapi-best-architecture/issues/1317",
-          "id": 7149414378,
-          "node_id": "I_kwDOJTx9i88AAAABqiNn6g",
-          "number": 1317,
-          "title": "执行fba alembic upgrade head，提示：Error: Unrecognized arguments: head",
-          "user": {
-            "login": "feiwu999",
-            "id": 51976229,
-            "node_id": "MDQ6VXNlcjUxOTc2MjI5",
-            "avatar_url": "https://avatars.githubusercontent.com/u/51976229?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/feiwu999",
-            "html_url": "https://github.com/feiwu999",
-            "followers_url": "https://api.github.com/users/feiwu999/followers",
-            "following_url": "https://api.github.com/users/feiwu999/following{/other_user}",
-            "gists_url": "https://api.github.com/users/feiwu999/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/feiwu999/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/feiwu999/subscriptions",
-            "organizations_url": "https://api.github.com/users/feiwu999/orgs",
-            "repos_url": "https://api.github.com/users/feiwu999/repos",
-            "events_url": "https://api.github.com/users/feiwu999/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/feiwu999/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 1,
-          "created_at": "2026-12-21T06:08:40Z",
-          "updated_at": "2026-12-23T02:21:20Z",
-          "closed_at": "2026-12-23T02:21:20Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "执行fba alembic upgrade head    ，提示：\nUsage: fba-cli alembic upgrade [--revision REVISION] [-h]\n\n**Error: Unrecognized arguments: head**\n\n按照AI建议修复：\n原因\nUpgrade / Downgrade 的 @cappa.command 上带有 default_long=True 参数，cappa 会因此把 revision 字段解析成 --revision REVISION 选项，而不接受位置参数，所以 fba alembic upgrade head 里的 head 被当成多余参数，报错 Unrecognized arguments: head。\n同时发现 run_alembic 直接调用 alembic 可执行文件，依赖 PATH，在未激活虚拟环境的终端会出现 FileNotFoundError。\n修改（cli.py）\n移除 Upgrade、Downgrade 命令上的 default_long=True，让 revision 成为位置参数\nrun_alembic 改为 [sys.executable, '-m', 'alembic', *args]，保证始终使用当前环境的 alembic\n验证\nfba alembic upgrade head 已成功执行，数据库当前版本变为 2fbd6b148573 (head)\n参数解析确认：未提供版本参数时，upgrade 默认使用 head，downgrade 默认使用 -1；downgrade -1 也能正常解析为位置参数\n\n<img width=\"1828\" height=\"955\" alt=\"image\" src=\"https://github.com/user-attachments/assets/806c1dab-f237-4b95-989e-31f7f2dcb958\" />",
-          "reactions": {
-            "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-23T02:21:21Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "24507745798",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 624721291,
-        "name": "fastapi-practices/fastapi-best-architecture",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 1318,
-        "pull_request": {
-          "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/pulls/1318",
-          "id": 5991579140,
-          "number": 1318,
-          "head": {
-            "ref": "fix/alembic-revision-1317",
-            "sha": "3a60b0c12ba457869d85f00231ba91b16736a797",
-            "repo": {
-              "id": 624721291,
-              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
-              "name": "fastapi-best-architecture"
-            }
-          },
-          "base": {
-            "ref": "master",
-            "sha": "eb3c4224e1fd85d124f974615884498dea064019",
-            "repo": {
-              "id": 624721291,
-              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
-              "name": "fastapi-best-architecture"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-23T02:21:19Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "24506547361",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 624721291,
-        "name": "fastapi-practices/fastapi-best-architecture",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 1318,
-        "pull_request": {
-          "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/pulls/1318",
-          "id": 5991579140,
-          "number": 1318,
-          "head": {
-            "ref": "fix/alembic-revision-1317",
-            "sha": "3a60b0c12ba457869d85f00231ba91b16736a797",
-            "repo": {
-              "id": 624721291,
-              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
-              "name": "fastapi-best-architecture"
-            }
-          },
-          "base": {
-            "ref": "master",
-            "sha": "eb3c4224e1fd85d124f974615884498dea064019",
-            "repo": {
-              "id": 624721291,
-              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
-              "name": "fastapi-best-architecture"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-23T02:09:04Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "30852972772",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 855534641,
-        "name": "fastapi-practices/fastapi_best_architecture_docs",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi_best_architecture_docs"
-      },
-      "payload": {
-        "repository_id": 855534641,
-        "push_id": 55515432328,
-        "ref": "refs/heads/master",
-        "head": "ee72033c1d3f4f35726f0eb28141bf458f4547b8",
-        "before": "d37edf0c15f39838e76825179a9246abe9a73541"
-      },
-      "public": true,
-      "created_at": "2026-12-19T16:23:48Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "24216114540",
-      "type": "IssueCommentEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 624721291,
-        "name": "fastapi-practices/fastapi-best-architecture",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
-      },
-      "payload": {
-        "action": "created",
-        "issue": {
-          "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317",
-          "repository_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
-          "labels_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317/labels{/name}",
-          "comments_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317/comments",
-          "events_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317/events",
-          "html_url": "https://github.com/fastapi-practices/fastapi-best-architecture/issues/1317",
-          "id": 7149414378,
-          "node_id": "I_kwDOJTx9i88AAAABqiNn6g",
-          "number": 1317,
-          "title": "执行fba alembic upgrade head，提示：Error: Unrecognized arguments: head",
-          "user": {
-            "login": "feiwu999",
-            "id": 51976229,
-            "node_id": "MDQ6VXNlcjUxOTc2MjI5",
-            "avatar_url": "https://avatars.githubusercontent.com/u/51976229?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/feiwu999",
-            "html_url": "https://github.com/feiwu999",
-            "followers_url": "https://api.github.com/users/feiwu999/followers",
-            "following_url": "https://api.github.com/users/feiwu999/following{/other_user}",
-            "gists_url": "https://api.github.com/users/feiwu999/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/feiwu999/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/feiwu999/subscriptions",
-            "organizations_url": "https://api.github.com/users/feiwu999/orgs",
-            "repos_url": "https://api.github.com/users/feiwu999/repos",
-            "events_url": "https://api.github.com/users/feiwu999/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/feiwu999/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 1,
-          "created_at": "2026-12-21T06:08:40Z",
-          "updated_at": "2026-12-23T02:21:20Z",
-          "closed_at": "2026-12-23T02:21:20Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "执行fba alembic upgrade head    ，提示：\nUsage: fba-cli alembic upgrade [--revision REVISION] [-h]\n\n**Error: Unrecognized arguments: head**\n\n按照AI建议修复：\n原因\nUpgrade / Downgrade 的 @cappa.command 上带有 default_long=True 参数，cappa 会因此把 revision 字段解析成 --revision REVISION 选项，而不接受位置参数，所以 fba alembic upgrade head 里的 head 被当成多余参数，报错 Unrecognized arguments: head。\n同时发现 run_alembic 直接调用 alembic 可执行文件，依赖 PATH，在未激活虚拟环境的终端会出现 FileNotFoundError。\n修改（cli.py）\n移除 Upgrade、Downgrade 命令上的 default_long=True，让 revision 成为位置参数\nrun_alembic 改为 [sys.executable, '-m', 'alembic', *args]，保证始终使用当前环境的 alembic\n验证\nfba alembic upgrade head 已成功执行，数据库当前版本变为 2fbd6b148573 (head)\n参数解析确认：未提供版本参数时，upgrade 默认使用 head，downgrade 默认使用 -1；downgrade -1 也能正常解析为位置参数\n\n<img width=\"1828\" height=\"955\" alt=\"image\" src=\"https://github.com/user-attachments/assets/806c1dab-f237-4b95-989e-31f7f2dcb958\" />",
-          "reactions": {
-            "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "comment": {
-          "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/comments/7904040121",
-          "html_url": "https://github.com/fastapi-practices/fastapi-best-architecture/issues/1317#issuecomment-7904040121",
-          "issue_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/1317",
-          "id": 7904040121,
-          "node_id": "IC_kwDOJTx9i88AAAAB1x4UuQ",
-          "user": {
-            "login": "wu-clan",
-            "id": 52145145,
-            "node_id": "MDQ6VXNlcjUyMTQ1MTQ1",
-            "avatar_url": "https://avatars.githubusercontent.com/u/52145145?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/wu-clan",
-            "html_url": "https://github.com/wu-clan",
-            "followers_url": "https://api.github.com/users/wu-clan/followers",
-            "following_url": "https://api.github.com/users/wu-clan/following{/other_user}",
-            "gists_url": "https://api.github.com/users/wu-clan/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/wu-clan/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/wu-clan/subscriptions",
-            "organizations_url": "https://api.github.com/users/wu-clan/orgs",
-            "repos_url": "https://api.github.com/users/wu-clan/repos",
-            "events_url": "https://api.github.com/users/wu-clan/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/wu-clan/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "created_at": "2026-12-21T06:43:23Z",
-          "updated_at": "2026-12-21T06:43:23Z",
-          "body": "我们确实忽略了指定版本的方式，这是一个优化项，我认为可行",
-          "pin": null,
-          "reactions": {
-            "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/issues/comments/7904040121/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "performed_via_github_app": null,
-          "minimized": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T06:43:23Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "30722486678",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 855534641,
-        "name": "fastapi-practices/fastapi_best_architecture_docs",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi_best_architecture_docs"
-      },
-      "payload": {
-        "repository_id": 855534641,
-        "push_id": 55514665712,
-        "ref": "refs/heads/master",
-        "head": "8f52812f2a33d8adda1d893bf28377d3fde988af",
-        "before": "1a088167e64af666c28503988dd7bcccedce7ec0"
-      },
-      "public": true,
-      "created_at": "2026-12-19T16:15:58Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "30184361496",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 624721291,
-        "name": "fastapi-practices/fastapi-best-architecture",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
-      },
-      "payload": {
-        "repository_id": 624721291,
-        "push_id": 54566506576,
-        "ref": "refs/heads/optimize-grafana-logs",
-        "head": "d98975cc614dd9a42dbd0a6e3d4147216ccedcf1",
-        "before": "d48a745b90be43393ef11c2cb2eed3b57027524b"
-      },
-      "public": true,
-      "created_at": "2026-12-14T01:34:57Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "30180242479",
-      "type": "DeleteEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 624721291,
-        "name": "fastapi-practices/fastapi-best-architecture",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
-      },
-      "payload": {
-        "ref": "optimize-grafana-logs",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/optimize-grafana-logs",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-14T03:06:35Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
     }
   ],
-  "updated_at": "2026-12-26T04:32:38.840Z"
+  "updated_at": "2026-12-27T04:14:53.046Z"
 }
