@@ -27,14 +27,124 @@
     "hireable": true,
     "bio": null,
     "twitter_username": null,
-    "public_repos": 30,
+    "public_repos": 31,
     "public_gists": 1,
-    "followers": 111,
+    "followers": 110,
     "following": 3,
     "created_at": "2019-06-24T02:42:02Z",
     "updated_at": "2026-11-29T04:53:41Z"
   },
   "uR": [
+    {
+      "id": 1519221000,
+      "node_id": "R_kgDOWo15CA",
+      "name": "api_key_ui",
+      "full_name": "wu-clan/api_key_ui",
+      "private": false,
+      "owner": {
+        "login": "wu-clan",
+        "id": 52145145,
+        "node_id": "MDQ6VXNlcjUyMTQ1MTQ1",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "html_url": "https://github.com/wu-clan",
+        "followers_url": "https://api.github.com/users/wu-clan/followers",
+        "following_url": "https://api.github.com/users/wu-clan/following{/other_user}",
+        "gists_url": "https://api.github.com/users/wu-clan/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/wu-clan/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/wu-clan/subscriptions",
+        "organizations_url": "https://api.github.com/users/wu-clan/orgs",
+        "repos_url": "https://api.github.com/users/wu-clan/repos",
+        "events_url": "https://api.github.com/users/wu-clan/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/wu-clan/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/wu-clan/api_key_ui",
+      "description": null,
+      "fork": true,
+      "url": "https://api.github.com/repos/wu-clan/api_key_ui",
+      "forks_url": "https://api.github.com/repos/wu-clan/api_key_ui/forks",
+      "keys_url": "https://api.github.com/repos/wu-clan/api_key_ui/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/wu-clan/api_key_ui/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/wu-clan/api_key_ui/teams",
+      "hooks_url": "https://api.github.com/repos/wu-clan/api_key_ui/hooks",
+      "issue_events_url": "https://api.github.com/repos/wu-clan/api_key_ui/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/wu-clan/api_key_ui/events",
+      "assignees_url": "https://api.github.com/repos/wu-clan/api_key_ui/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/wu-clan/api_key_ui/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/wu-clan/api_key_ui/tags",
+      "blobs_url": "https://api.github.com/repos/wu-clan/api_key_ui/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/wu-clan/api_key_ui/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/wu-clan/api_key_ui/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/wu-clan/api_key_ui/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/wu-clan/api_key_ui/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/wu-clan/api_key_ui/languages",
+      "stargazers_url": "https://api.github.com/repos/wu-clan/api_key_ui/stargazers",
+      "contributors_url": "https://api.github.com/repos/wu-clan/api_key_ui/contributors",
+      "subscribers_url": "https://api.github.com/repos/wu-clan/api_key_ui/subscribers",
+      "subscription_url": "https://api.github.com/repos/wu-clan/api_key_ui/subscription",
+      "commits_url": "https://api.github.com/repos/wu-clan/api_key_ui/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/wu-clan/api_key_ui/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/wu-clan/api_key_ui/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/wu-clan/api_key_ui/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/wu-clan/api_key_ui/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/wu-clan/api_key_ui/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/wu-clan/api_key_ui/merges",
+      "archive_url": "https://api.github.com/repos/wu-clan/api_key_ui/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/wu-clan/api_key_ui/downloads",
+      "issues_url": "https://api.github.com/repos/wu-clan/api_key_ui/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/wu-clan/api_key_ui/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/wu-clan/api_key_ui/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/wu-clan/api_key_ui/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/wu-clan/api_key_ui/labels{/name}",
+      "releases_url": "https://api.github.com/repos/wu-clan/api_key_ui/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/wu-clan/api_key_ui/deployments",
+      "created_at": "2026-12-31T08:37:54Z",
+      "updated_at": "2026-12-31T08:37:55Z",
+      "pushed_at": "2026-12-31T13:50:47Z",
+      "git_url": "git://github.com/wu-clan/api_key_ui.git",
+      "ssh_url": "git@github.com:wu-clan/api_key_ui.git",
+      "clone_url": "https://github.com/wu-clan/api_key_ui.git",
+      "svn_url": "https://github.com/wu-clan/api_key_ui",
+      "homepage": null,
+      "size": 38,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": null,
+      "has_issues": false,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "master",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
     {
       "id": 475792797,
       "node_id": "R_kgDOHFwFnQ",
@@ -574,13 +684,13 @@
       "deployments_url": "https://api.github.com/repos/wu-clan/homepage/deployments",
       "created_at": "2024-09-04T11:27:39Z",
       "updated_at": "2026-11-28T23:39:45Z",
-      "pushed_at": "2026-12-30T04:53:56Z",
+      "pushed_at": "2026-12-31T04:57:35Z",
       "git_url": "git://github.com/wu-clan/homepage.git",
       "ssh_url": "git@github.com:wu-clan/homepage.git",
       "clone_url": "https://github.com/wu-clan/homepage.git",
       "svn_url": "https://github.com/wu-clan/homepage",
       "homepage": "https://wu-clan.github.io/homepage/",
-      "size": 2714,
+      "size": 2777,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "HTML",
@@ -3596,13 +3706,13 @@
       "deployments_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/deployments",
       "created_at": "2023-04-07T05:21:11Z",
       "updated_at": "2026-12-31T03:10:59Z",
-      "pushed_at": "2026-12-27T13:08:27Z",
+      "pushed_at": "2026-12-31T08:44:21Z",
       "git_url": "git://github.com/fastapi-practices/fastapi-best-architecture.git",
       "ssh_url": "git@github.com:fastapi-practices/fastapi-best-architecture.git",
       "clone_url": "https://github.com/fastapi-practices/fastapi-best-architecture.git",
       "svn_url": "https://github.com/fastapi-practices/fastapi-best-architecture",
       "homepage": "https://docs.fba.wu-clan.cc",
-      "size": 31626,
+      "size": 31836,
       "stargazers_count": 2653,
       "watchers_count": 2653,
       "language": "Python",
@@ -5132,13 +5242,13 @@
       "deployments_url": "https://api.github.com/repos/fastapi-practices/plugins/deployments",
       "created_at": "2026-01-22T08:40:37Z",
       "updated_at": "2026-11-28T23:39:48Z",
-      "pushed_at": "2026-12-31T02:16:14Z",
+      "pushed_at": "2026-12-31T10:50:36Z",
       "git_url": "git://github.com/fastapi-practices/plugins.git",
       "ssh_url": "git@github.com:fastapi-practices/plugins.git",
       "clone_url": "https://github.com/fastapi-practices/plugins.git",
       "svn_url": "https://github.com/fastapi-practices/plugins",
       "homepage": "",
-      "size": 248,
+      "size": 253,
       "stargazers_count": 4,
       "watchers_count": 4,
       "language": "TypeScript",
@@ -7831,13 +7941,13 @@
           "deployments_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/deployments",
           "created_at": "2023-04-07T05:21:11Z",
           "updated_at": "2026-12-31T03:10:59Z",
-          "pushed_at": "2026-12-27T13:08:27Z",
+          "pushed_at": "2026-12-31T08:44:21Z",
           "git_url": "git://github.com/fastapi-practices/fastapi-best-architecture.git",
           "ssh_url": "git@github.com:fastapi-practices/fastapi-best-architecture.git",
           "clone_url": "https://github.com/fastapi-practices/fastapi-best-architecture.git",
           "svn_url": "https://github.com/fastapi-practices/fastapi-best-architecture",
           "homepage": "https://docs.fba.wu-clan.cc",
-          "size": 31626,
+          "size": 31836,
           "stargazers_count": 2653,
           "watchers_count": 2653,
           "language": "Python",
@@ -9367,13 +9477,13 @@
           "deployments_url": "https://api.github.com/repos/fastapi-practices/plugins/deployments",
           "created_at": "2026-01-22T08:40:37Z",
           "updated_at": "2026-11-28T23:39:48Z",
-          "pushed_at": "2026-12-31T02:16:14Z",
+          "pushed_at": "2026-12-31T10:50:36Z",
           "git_url": "git://github.com/fastapi-practices/plugins.git",
           "ssh_url": "git@github.com:fastapi-practices/plugins.git",
           "clone_url": "https://github.com/fastapi-practices/plugins.git",
           "svn_url": "https://github.com/fastapi-practices/plugins",
           "homepage": "",
-          "size": 248,
+          "size": 253,
           "stargazers_count": 4,
           "watchers_count": 4,
           "language": "TypeScript",
@@ -11998,6 +12108,123 @@
       },
       "repos": [
         {
+          "id": 1511190900,
+          "node_id": "R_kgDOWhLxdA",
+          "name": "helmr",
+          "full_name": "num-scope/helmr",
+          "private": false,
+          "owner": {
+            "login": "num-scope",
+            "id": 292966555,
+            "node_id": "O_kgDOEXZQmw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/292966555?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/num-scope",
+            "html_url": "https://github.com/num-scope",
+            "followers_url": "https://api.github.com/users/num-scope/followers",
+            "following_url": "https://api.github.com/users/num-scope/following{/other_user}",
+            "gists_url": "https://api.github.com/users/num-scope/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/num-scope/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/num-scope/subscriptions",
+            "organizations_url": "https://api.github.com/users/num-scope/orgs",
+            "repos_url": "https://api.github.com/users/num-scope/repos",
+            "events_url": "https://api.github.com/users/num-scope/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/num-scope/received_events",
+            "type": "Organization",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "html_url": "https://github.com/num-scope/helmr",
+          "description": "A native macOS app for managing multiple AI coding agents across local and remote projects.",
+          "fork": false,
+          "url": "https://api.github.com/repos/num-scope/helmr",
+          "forks_url": "https://api.github.com/repos/num-scope/helmr/forks",
+          "keys_url": "https://api.github.com/repos/num-scope/helmr/keys{/key_id}",
+          "collaborators_url": "https://api.github.com/repos/num-scope/helmr/collaborators{/collaborator}",
+          "teams_url": "https://api.github.com/repos/num-scope/helmr/teams",
+          "hooks_url": "https://api.github.com/repos/num-scope/helmr/hooks",
+          "issue_events_url": "https://api.github.com/repos/num-scope/helmr/issues/events{/number}",
+          "events_url": "https://api.github.com/repos/num-scope/helmr/events",
+          "assignees_url": "https://api.github.com/repos/num-scope/helmr/assignees{/user}",
+          "branches_url": "https://api.github.com/repos/num-scope/helmr/branches{/branch}",
+          "tags_url": "https://api.github.com/repos/num-scope/helmr/tags",
+          "blobs_url": "https://api.github.com/repos/num-scope/helmr/git/blobs{/sha}",
+          "git_tags_url": "https://api.github.com/repos/num-scope/helmr/git/tags{/sha}",
+          "git_refs_url": "https://api.github.com/repos/num-scope/helmr/git/refs{/sha}",
+          "trees_url": "https://api.github.com/repos/num-scope/helmr/git/trees{/sha}",
+          "statuses_url": "https://api.github.com/repos/num-scope/helmr/statuses/{sha}",
+          "languages_url": "https://api.github.com/repos/num-scope/helmr/languages",
+          "stargazers_url": "https://api.github.com/repos/num-scope/helmr/stargazers",
+          "contributors_url": "https://api.github.com/repos/num-scope/helmr/contributors",
+          "subscribers_url": "https://api.github.com/repos/num-scope/helmr/subscribers",
+          "subscription_url": "https://api.github.com/repos/num-scope/helmr/subscription",
+          "commits_url": "https://api.github.com/repos/num-scope/helmr/commits{/sha}",
+          "git_commits_url": "https://api.github.com/repos/num-scope/helmr/git/commits{/sha}",
+          "comments_url": "https://api.github.com/repos/num-scope/helmr/comments{/number}",
+          "issue_comment_url": "https://api.github.com/repos/num-scope/helmr/issues/comments{/number}",
+          "contents_url": "https://api.github.com/repos/num-scope/helmr/contents/{+path}",
+          "compare_url": "https://api.github.com/repos/num-scope/helmr/compare/{base}...{head}",
+          "merges_url": "https://api.github.com/repos/num-scope/helmr/merges",
+          "archive_url": "https://api.github.com/repos/num-scope/helmr/{archive_format}{/ref}",
+          "downloads_url": "https://api.github.com/repos/num-scope/helmr/downloads",
+          "issues_url": "https://api.github.com/repos/num-scope/helmr/issues{/number}",
+          "pulls_url": "https://api.github.com/repos/num-scope/helmr/pulls{/number}",
+          "milestones_url": "https://api.github.com/repos/num-scope/helmr/milestones{/number}",
+          "notifications_url": "https://api.github.com/repos/num-scope/helmr/notifications{?since,all,participating}",
+          "labels_url": "https://api.github.com/repos/num-scope/helmr/labels{/name}",
+          "releases_url": "https://api.github.com/repos/num-scope/helmr/releases{/id}",
+          "deployments_url": "https://api.github.com/repos/num-scope/helmr/deployments",
+          "created_at": "2026-12-25T09:27:05Z",
+          "updated_at": "2026-12-31T08:24:14Z",
+          "pushed_at": "2026-12-31T16:54:12Z",
+          "git_url": "git://github.com/num-scope/helmr.git",
+          "ssh_url": "git@github.com:num-scope/helmr.git",
+          "clone_url": "https://github.com/num-scope/helmr.git",
+          "svn_url": "https://github.com/num-scope/helmr",
+          "homepage": null,
+          "size": 3303,
+          "stargazers_count": 3,
+          "watchers_count": 3,
+          "language": "Rust",
+          "has_issues": true,
+          "has_projects": true,
+          "has_downloads": false,
+          "has_wiki": true,
+          "has_pages": false,
+          "has_discussions": false,
+          "forks_count": 0,
+          "mirror_url": null,
+          "archived": false,
+          "disabled": false,
+          "open_issues_count": 0,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          },
+          "allow_forking": true,
+          "is_template": false,
+          "web_commit_signoff_required": false,
+          "has_pull_requests": true,
+          "pull_request_creation_policy": "all",
+          "topics": [],
+          "visibility": "public",
+          "forks": 0,
+          "open_issues": 0,
+          "watchers": 3,
+          "default_branch": "main",
+          "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+          },
+          "custom_properties": {}
+        },
+        {
           "id": 1299969979,
           "node_id": "R_kgDOTXv3uw",
           "name": "pix",
@@ -12115,123 +12342,6 @@
           "custom_properties": {}
         },
         {
-          "id": 1511190900,
-          "node_id": "R_kgDOWhLxdA",
-          "name": "helmr",
-          "full_name": "num-scope/helmr",
-          "private": false,
-          "owner": {
-            "login": "num-scope",
-            "id": 292966555,
-            "node_id": "O_kgDOEXZQmw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/292966555?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/num-scope",
-            "html_url": "https://github.com/num-scope",
-            "followers_url": "https://api.github.com/users/num-scope/followers",
-            "following_url": "https://api.github.com/users/num-scope/following{/other_user}",
-            "gists_url": "https://api.github.com/users/num-scope/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/num-scope/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/num-scope/subscriptions",
-            "organizations_url": "https://api.github.com/users/num-scope/orgs",
-            "repos_url": "https://api.github.com/users/num-scope/repos",
-            "events_url": "https://api.github.com/users/num-scope/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/num-scope/received_events",
-            "type": "Organization",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "html_url": "https://github.com/num-scope/helmr",
-          "description": "A native macOS app for managing multiple AI coding agents across local and remote projects.",
-          "fork": false,
-          "url": "https://api.github.com/repos/num-scope/helmr",
-          "forks_url": "https://api.github.com/repos/num-scope/helmr/forks",
-          "keys_url": "https://api.github.com/repos/num-scope/helmr/keys{/key_id}",
-          "collaborators_url": "https://api.github.com/repos/num-scope/helmr/collaborators{/collaborator}",
-          "teams_url": "https://api.github.com/repos/num-scope/helmr/teams",
-          "hooks_url": "https://api.github.com/repos/num-scope/helmr/hooks",
-          "issue_events_url": "https://api.github.com/repos/num-scope/helmr/issues/events{/number}",
-          "events_url": "https://api.github.com/repos/num-scope/helmr/events",
-          "assignees_url": "https://api.github.com/repos/num-scope/helmr/assignees{/user}",
-          "branches_url": "https://api.github.com/repos/num-scope/helmr/branches{/branch}",
-          "tags_url": "https://api.github.com/repos/num-scope/helmr/tags",
-          "blobs_url": "https://api.github.com/repos/num-scope/helmr/git/blobs{/sha}",
-          "git_tags_url": "https://api.github.com/repos/num-scope/helmr/git/tags{/sha}",
-          "git_refs_url": "https://api.github.com/repos/num-scope/helmr/git/refs{/sha}",
-          "trees_url": "https://api.github.com/repos/num-scope/helmr/git/trees{/sha}",
-          "statuses_url": "https://api.github.com/repos/num-scope/helmr/statuses/{sha}",
-          "languages_url": "https://api.github.com/repos/num-scope/helmr/languages",
-          "stargazers_url": "https://api.github.com/repos/num-scope/helmr/stargazers",
-          "contributors_url": "https://api.github.com/repos/num-scope/helmr/contributors",
-          "subscribers_url": "https://api.github.com/repos/num-scope/helmr/subscribers",
-          "subscription_url": "https://api.github.com/repos/num-scope/helmr/subscription",
-          "commits_url": "https://api.github.com/repos/num-scope/helmr/commits{/sha}",
-          "git_commits_url": "https://api.github.com/repos/num-scope/helmr/git/commits{/sha}",
-          "comments_url": "https://api.github.com/repos/num-scope/helmr/comments{/number}",
-          "issue_comment_url": "https://api.github.com/repos/num-scope/helmr/issues/comments{/number}",
-          "contents_url": "https://api.github.com/repos/num-scope/helmr/contents/{+path}",
-          "compare_url": "https://api.github.com/repos/num-scope/helmr/compare/{base}...{head}",
-          "merges_url": "https://api.github.com/repos/num-scope/helmr/merges",
-          "archive_url": "https://api.github.com/repos/num-scope/helmr/{archive_format}{/ref}",
-          "downloads_url": "https://api.github.com/repos/num-scope/helmr/downloads",
-          "issues_url": "https://api.github.com/repos/num-scope/helmr/issues{/number}",
-          "pulls_url": "https://api.github.com/repos/num-scope/helmr/pulls{/number}",
-          "milestones_url": "https://api.github.com/repos/num-scope/helmr/milestones{/number}",
-          "notifications_url": "https://api.github.com/repos/num-scope/helmr/notifications{?since,all,participating}",
-          "labels_url": "https://api.github.com/repos/num-scope/helmr/labels{/name}",
-          "releases_url": "https://api.github.com/repos/num-scope/helmr/releases{/id}",
-          "deployments_url": "https://api.github.com/repos/num-scope/helmr/deployments",
-          "created_at": "2026-12-25T09:27:05Z",
-          "updated_at": "2026-12-27T13:54:46Z",
-          "pushed_at": "2026-12-31T03:48:10Z",
-          "git_url": "git://github.com/num-scope/helmr.git",
-          "ssh_url": "git@github.com:num-scope/helmr.git",
-          "clone_url": "https://github.com/num-scope/helmr.git",
-          "svn_url": "https://github.com/num-scope/helmr",
-          "homepage": null,
-          "size": 3046,
-          "stargazers_count": 1,
-          "watchers_count": 1,
-          "language": "Rust",
-          "has_issues": true,
-          "has_projects": true,
-          "has_downloads": false,
-          "has_wiki": true,
-          "has_pages": false,
-          "has_discussions": false,
-          "forks_count": 0,
-          "mirror_url": null,
-          "archived": false,
-          "disabled": false,
-          "open_issues_count": 0,
-          "license": {
-            "key": "mit",
-            "name": "MIT License",
-            "spdx_id": "MIT",
-            "url": "https://api.github.com/licenses/mit",
-            "node_id": "MDc6TGljZW5zZTEz"
-          },
-          "allow_forking": true,
-          "is_template": false,
-          "web_commit_signoff_required": false,
-          "has_pull_requests": true,
-          "pull_request_creation_policy": "all",
-          "topics": [],
-          "visibility": "public",
-          "forks": 0,
-          "open_issues": 0,
-          "watchers": 1,
-          "default_branch": "main",
-          "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": false
-          },
-          "custom_properties": {}
-        },
-        {
           "id": 1511190512,
           "node_id": "R_kgDOWhLv8A",
           "name": "helmr-core",
@@ -12300,13 +12410,13 @@
           "deployments_url": "https://api.github.com/repos/num-scope/helmr-core/deployments",
           "created_at": "2026-12-25T09:26:42Z",
           "updated_at": "2026-12-27T13:43:26Z",
-          "pushed_at": "2026-12-31T03:48:04Z",
+          "pushed_at": "2026-12-31T10:31:52Z",
           "git_url": "git://github.com/num-scope/helmr-core.git",
           "ssh_url": "git@github.com:num-scope/helmr-core.git",
           "clone_url": "https://github.com/num-scope/helmr-core.git",
           "svn_url": "https://github.com/num-scope/helmr-core",
           "homepage": null,
-          "size": 610,
+          "size": 611,
           "stargazers_count": 0,
           "watchers_count": 0,
           "language": "Rust",
@@ -13055,6 +13165,856 @@
   ],
   "ev": [
     {
+      "id": "32002934898",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190900,
+        "name": "num-scope/helmr",
+        "url": "https://api.github.com/repos/num-scope/helmr"
+      },
+      "payload": {
+        "repository_id": 1511190900,
+        "push_id": 57728699961,
+        "ref": "refs/heads/main",
+        "head": "e49bc6becfd509ffb83a637ffcb9f7404eaa5869",
+        "before": "da21d325359a586bf4730a8485a8e52dadb49638"
+      },
+      "public": true,
+      "created_at": "2026-12-31T09:49:22Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "31991947064",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1139655422,
+        "name": "fastapi-practices/plugins",
+        "url": "https://api.github.com/repos/fastapi-practices/plugins"
+      },
+      "payload": {
+        "repository_id": 1139655422,
+        "push_id": 57672836727,
+        "ref": "refs/heads/master",
+        "head": "88add0de4667ce0fd253edb5b6aabceb3a740a8f",
+        "before": "6897e0db8eee4a8f839535aa518bbcfe81e97bc8"
+      },
+      "public": true,
+      "created_at": "2026-12-31T02:14:23Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "31959453439",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190900,
+        "name": "num-scope/helmr",
+        "url": "https://api.github.com/repos/num-scope/helmr"
+      },
+      "payload": {
+        "repository_id": 1511190900,
+        "push_id": 57512369092,
+        "ref": "refs/heads/main",
+        "head": "bf5402ce652b1c1bc9c6c969032ea1d9e2833a2d",
+        "before": "e1397c69a020ab49da33bf453096f3219ed9191e"
+      },
+      "public": true,
+      "created_at": "2026-12-30T08:01:19Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "31959370754",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190512,
+        "name": "num-scope/helmr-core",
+        "url": "https://api.github.com/repos/num-scope/helmr-core"
+      },
+      "payload": {
+        "repository_id": 1511190512,
+        "push_id": 57512287629,
+        "ref": "refs/heads/main",
+        "head": "fa564452476c034e932e7aca3685b39b785de6c0",
+        "before": "30d05079c221c2ce1d56f995d82cd64104397b36"
+      },
+      "public": true,
+      "created_at": "2026-12-30T08:00:47Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "25589641873",
+      "type": "IssueCommentEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1134355625,
+        "name": "fastapi-practices/api_key",
+        "url": "https://api.github.com/repos/fastapi-practices/api_key"
+      },
+      "payload": {
+        "action": "created",
+        "issue": {
+          "url": "https://api.github.com/repos/fastapi-practices/api_key/issues/7",
+          "repository_url": "https://api.github.com/repos/fastapi-practices/api_key",
+          "labels_url": "https://api.github.com/repos/fastapi-practices/api_key/issues/7/labels{/name}",
+          "comments_url": "https://api.github.com/repos/fastapi-practices/api_key/issues/7/comments",
+          "events_url": "https://api.github.com/repos/fastapi-practices/api_key/issues/7/events",
+          "html_url": "https://github.com/fastapi-practices/api_key/pull/7",
+          "id": 7399557028,
+          "node_id": "PR_kwDOQ5zkqc8AAAABbtOEKw",
+          "number": 7,
+          "title": "feat: 支持 API Key 接口与内部 MCP 权限范围白名单及使用日志",
+          "user": {
+            "login": "dividduang",
+            "id": 110005582,
+            "node_id": "U_kgDOBo6NTg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/110005582?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/dividduang",
+            "html_url": "https://github.com/dividduang",
+            "followers_url": "https://api.github.com/users/dividduang/followers",
+            "following_url": "https://api.github.com/users/dividduang/following{/other_user}",
+            "gists_url": "https://api.github.com/users/dividduang/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/dividduang/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/dividduang/subscriptions",
+            "organizations_url": "https://api.github.com/users/dividduang/orgs",
+            "repos_url": "https://api.github.com/users/dividduang/repos",
+            "events_url": "https://api.github.com/users/dividduang/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/dividduang/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 1,
+          "created_at": "2026-12-31T01:01:59Z",
+          "updated_at": "2026-12-31T17:19:04Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "draft": false,
+          "pull_request": {
+            "url": "https://api.github.com/repos/fastapi-practices/api_key/pulls/7",
+            "html_url": "https://github.com/fastapi-practices/api_key/pull/7",
+            "diff_url": "https://github.com/fastapi-practices/api_key/pull/7.diff",
+            "patch_url": "https://github.com/fastapi-practices/api_key/pull/7.patch",
+            "merged_at": null
+          },
+          "body": "## 背景\n\n目前 `api_key` 插件文档建议「如需限制 API Key 权限，请创建专用角色和 API 用户」。在实际调用场景中，往往希望在**同一把用户 Key 上进一步收窄可调用的接口与 MCP 范围**（类似角色数据范围的叠加收窄：Key 范围 ∩ 用户原有 RBAC/数据权限），同时需要审计 Key 的调用记录。另外，业务系统挂载在 `/mcp/*` 下的内部 FastMCP 服务也使用 `Bearer fba-` API Key 鉴权，但此前无法按 Key 限制具体服务或工具。\n\n## 变更内容\n\n1. **Key 级权限范围白名单（向后兼容）**\n   - `sys_api_key` 新增 `scope_mode`（`all` 全部放行 / `custom` 自定义白名单，默认 `all`）、`api_scope`（JSON）、`mcp_scope`（JSON）、`last_used_time`、`call_count`。\n   - `api_scope`：`method`（支持 `*`）+ `path` 模板，支持 `{param}` 单段参数与末尾 `/**` 通配。\n   - `mcp_scope`：MCP 挂载路径（如 `/mcp/example`）+ `all_tools` / `tools`。命中服务后 `initialize` / `tools/list` 等协议方法放行以保证 MCP 客户端完成握手，`tools/call` 严格按工具白名单校验。外部 MCP 客户端也可直接用 `Authorization: Bearer <api_key>` 连接内部 MCP 端点。\n   - 放行后仍进入原有 `JwtApiKeyAuthMiddleware` → `RBAC` / 数据权限，**只收窄、不放大**；普通 JWT 请求与非本插件前缀的 token 零拦截直穿。\n\n2. **访问控制与日志中间件 `ApiKeyAccessMiddleware`**\n   - 在 `hooks.py` 中插入到 `AuthenticationMiddleware` 之前（`ContextMiddleware` / `AccessMiddleware` 之内），越权请求在认证与业务处理前直接返回 HTTP 403 `{\"code\": 403, \"msg\": ...}`。\n   - 读取 MCP `tools/call` 请求体后通过自定义 `receive` 完整重放给下游，不影响 FastMCP 正常读取请求体，也不缓冲响应流（SSE 安全）。\n   - 写日志失败仅记录 warning，不影响业务响应。\n\n3. **使用日志**\n   - 新表 `sys_api_key_log`（含 `key_name` 快照、类别 `api` / `internal_mcp`、路径、`tool_name`、`status_code`、结果 `status`、拦截/错误摘要 `msg`、耗时、IP、User-Agent），并同步更新 `sys_api_key.call_count` / `last_used_time`。\n   - 新增 `GET /api/v1/sys/api-keys/logs` 分页接口（路由声明在 `/{pk}` 之前）：超管看全部，普通用户只能看本人 Key 的日志，支持类别/结果/关键字过滤。\n\n4. **范围选项接口 `GET /api/v1/sys/api-keys/scope-options`**\n   - 从 OpenAPI 生成 API 目录（排除 `/auth/` 登录类端点）。\n   - 自动发现 `app.routes` 中挂载在 `/mcp/*` 下的服务；沿 ASGI 包装链查找 FastMCP 标准的 `state.fastmcp_server` 调用 `list_tools()` 获取工具清单，**不依赖任何特定业务插件模块**；读取不到工具清单时返回空列表，前端支持手动输入工具名。插件自身零外部插件依赖。\n\n5. **数据库升级与测试**\n   - 全新安装由 ORM `create_all` 自动建表/含新列；存量库提供幂等脚本 `sql/postgresql/20261231_01_scope_and_log.sql` 补齐 `sys_api_key` 新列（新表 `sys_api_key_log` 在启动 `create_tables` 时自动创建）。\n   - `plugin.toml` 版本升至 `0.1.0`；更新 `README.md`；新增 `tests/test_scope.py`（纯函数 + FastAPI `TestClient` 中间件测试，不依赖外部数据库）。\n\n配套前端 UI PR：https://github.com/yzbf-lin/api_key_ui/pull/1\n\n## 验证\n\n- `pytest backend/plugin/api_key/tests/test_scope.py`：4 个用例全部通过（路径模板通配、JSON-RPC 单条/批量工具名解析、`all`/`custom` 范围判断、中间件 200/403 拦截与 body 重放、非 Key 请求不记日志）。\n- ruff 检查新增/修改代码通过。\n- 在挂载了 FastMCP `streamable-http` 服务的工程中实测验证：`scope-options` 自动识别 `/mcp/*` 挂载与工具数；白名单内 `tools/call` 正常返回 200，越权接口、越权工具、未授权挂载均返回 403 且写入日志。\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/fastapi-practices/api_key/issues/7/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/fastapi-practices/api_key/issues/7/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null
+        },
+        "comment": {
+          "url": "https://api.github.com/repos/fastapi-practices/api_key/issues/comments/8258668144",
+          "html_url": "https://github.com/fastapi-practices/api_key/pull/7#issuecomment-8258668144",
+          "issue_url": "https://api.github.com/repos/fastapi-practices/api_key/issues/7",
+          "id": 8258668144,
+          "node_id": "IC_kwDOQ5zkqc8AAAAB7EFGcA",
+          "user": {
+            "login": "wu-clan",
+            "id": 52145145,
+            "node_id": "MDQ6VXNlcjUyMTQ1MTQ1",
+            "avatar_url": "https://avatars.githubusercontent.com/u/52145145?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/wu-clan",
+            "html_url": "https://github.com/wu-clan",
+            "followers_url": "https://api.github.com/users/wu-clan/followers",
+            "following_url": "https://api.github.com/users/wu-clan/following{/other_user}",
+            "gists_url": "https://api.github.com/users/wu-clan/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/wu-clan/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/wu-clan/subscriptions",
+            "organizations_url": "https://api.github.com/users/wu-clan/orgs",
+            "repos_url": "https://api.github.com/users/wu-clan/repos",
+            "events_url": "https://api.github.com/users/wu-clan/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/wu-clan/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "created_at": "2026-12-31T15:48:39Z",
+          "updated_at": "2026-12-31T15:48:39Z",
+          "body": "感谢贡献接口白名单和使用日志！补充说明一下，最新提交 82158a8 调整了原方案中 MCP 相关的部分。\n\n为了让 `api_key` 适用于不同的业务系统，插件现在统一按 **HTTP 方法和路径** 校验访问范围。此前按路径前缀识别 MCP，会把普通接口也归为 MCP 请求，导致已加入白名单的接口仍返回 403。因此移除了服务发现、请求体解析和工具级白名单。MCP 服务仍可复用 API Key 认证，具体能调用哪些工具由服务自身校验。\n\n本次 PR 保留了接口白名单、使用日志和调用统计，也修复了 #6 中的用户上下文和密钥明文存储问题。白名单只能收窄所属用户已有的权限。\n\n从旧版升级时，请先停止旧服务，按 [README](https://github.com/fastapi-practices/api_key/blob/82158a8310ae5fa2bef15449a3a529fcb456e040/README.md) 执行存量数据库迁移。全新安装无需手动迁移。试用过此前版本的用户，请在恢复调用前复核通配规则和服务端的工具权限，原有工具白名单不会自动转换成接口授权。\n\n配套前端已同步调整，见 yzbf-lin/api_key_ui#2。",
+          "reactions": {
+            "url": "https://api.github.com/repos/fastapi-practices/api_key/issues/comments/8258668144/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "performed_via_github_app": null,
+          "minimized": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-31T15:48:39Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "31938739915",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190512,
+        "name": "num-scope/helmr-core",
+        "url": "https://api.github.com/repos/num-scope/helmr-core"
+      },
+      "payload": {
+        "repository_id": 1511190512,
+        "push_id": 57684173449,
+        "ref": "refs/heads/main",
+        "head": "9787fcd1655e3ddaad39ea6e73f5bf7e48c9706a",
+        "before": "0b9aebda51e266ea68f725c6d7578fad99287cd2"
+      },
+      "public": true,
+      "created_at": "2026-12-31T03:48:04Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "31929795914",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190512,
+        "name": "num-scope/helmr-core",
+        "url": "https://api.github.com/repos/num-scope/helmr-core"
+      },
+      "payload": {
+        "repository_id": 1511190512,
+        "push_id": 57491974489,
+        "ref": "refs/heads/main",
+        "head": "1819116bb4ddfe33bc1cce80402c91c68a962d8f",
+        "before": "a1bfc2f366bd22e32d7d61ca67374234b260194e"
+      },
+      "public": true,
+      "created_at": "2026-12-30T05:23:38Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "31916339576",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190900,
+        "name": "num-scope/helmr",
+        "url": "https://api.github.com/repos/num-scope/helmr"
+      },
+      "payload": {
+        "repository_id": 1511190900,
+        "push_id": 57478727864,
+        "ref": "refs/heads/main",
+        "head": "9bc5c0e39627882fd566f92a70d8b3deca9ebd89",
+        "before": "357a416879218df64e0257031ec887c62f82c2be"
+      },
+      "public": true,
+      "created_at": "2026-12-30T03:36:34Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "31914389528",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190900,
+        "name": "num-scope/helmr",
+        "url": "https://api.github.com/repos/num-scope/helmr"
+      },
+      "payload": {
+        "repository_id": 1511190900,
+        "push_id": 57474684576,
+        "ref": "refs/heads/main",
+        "head": "357a416879218df64e0257031ec887c62f82c2be",
+        "before": "13cdd5d967d92ae14978dc2e40c4698b45183ebf"
+      },
+      "public": true,
+      "created_at": "2026-12-30T03:04:40Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "31911502786",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190900,
+        "name": "num-scope/helmr",
+        "url": "https://api.github.com/repos/num-scope/helmr"
+      },
+      "payload": {
+        "repository_id": 1511190900,
+        "push_id": 57466382543,
+        "ref": "refs/heads/main",
+        "head": "13cdd5d967d92ae14978dc2e40c4698b45183ebf",
+        "before": "726ce9d576a11c6bb5356c82726be789488d7d34"
+      },
+      "public": true,
+      "created_at": "2026-12-30T02:00:06Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "25553013538",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 624721291,
+        "name": "fastapi-practices/fastapi-best-architecture",
+        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 1323,
+        "pull_request": {
+          "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/pulls/1323",
+          "id": 6159866253,
+          "number": 1323,
+          "head": {
+            "ref": "bump",
+            "sha": "ee92a99a2f3c2e35734479645aa45b5a0ea7e2cb",
+            "repo": {
+              "id": 624721291,
+              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
+              "name": "fastapi-best-architecture"
+            }
+          },
+          "base": {
+            "ref": "master",
+            "sha": "20f145751dcaebe25c0e34bf2df8e5fc7ba186c0",
+            "repo": {
+              "id": 624721291,
+              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
+              "name": "fastapi-best-architecture"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-31T08:44:18Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "25552555190",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1183987548,
+        "name": "yzbf-lin/api_key_ui",
+        "url": "https://api.github.com/repos/yzbf-lin/api_key_ui"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 2,
+        "pull_request": {
+          "url": "https://api.github.com/repos/yzbf-lin/api_key_ui/pulls/2",
+          "id": 6159866277,
+          "number": 2,
+          "head": {
+            "ref": "fix/api-key-scope-and-logs",
+            "sha": "d3e49140676518a67b702eb7fda0693212c708a8",
+            "repo": {
+              "id": 1519221000,
+              "url": "https://api.github.com/repos/wu-clan/api_key_ui",
+              "name": "api_key_ui"
+            }
+          },
+          "base": {
+            "ref": "master",
+            "sha": "21cb890b8c0e8f18924d2a57454f5d64943606af",
+            "repo": {
+              "id": 1183987548,
+              "url": "https://api.github.com/repos/yzbf-lin/api_key_ui",
+              "name": "api_key_ui"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-31T08:38:37Z"
+    },
+    {
+      "id": "25552554726",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 624721291,
+        "name": "fastapi-practices/fastapi-best-architecture",
+        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 1323,
+        "pull_request": {
+          "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/pulls/1323",
+          "id": 6159866253,
+          "number": 1323,
+          "head": {
+            "ref": "bump",
+            "sha": "ee92a99a2f3c2e35734479645aa45b5a0ea7e2cb",
+            "repo": {
+              "id": 624721291,
+              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
+              "name": "fastapi-best-architecture"
+            }
+          },
+          "base": {
+            "ref": "master",
+            "sha": "20f145751dcaebe25c0e34bf2df8e5fc7ba186c0",
+            "repo": {
+              "id": 624721291,
+              "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture",
+              "name": "fastapi-best-architecture"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-31T08:38:37Z",
+      "org": {
+        "id": 131736279,
+        "login": "fastapi-practices",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/fastapi-practices",
+        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
+      }
+    },
+    {
+      "id": "25552501447",
+      "type": "ForkEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1183987548,
+        "name": "yzbf-lin/api_key_ui",
+        "url": "https://api.github.com/repos/yzbf-lin/api_key_ui"
+      },
+      "payload": {
+        "action": "forked",
+        "forkee": {
+          "id": 1519221000,
+          "node_id": "R_kgDOWo15CA",
+          "name": "api_key_ui",
+          "full_name": "wu-clan/api_key_ui",
+          "private": false,
+          "owner": {
+            "login": "wu-clan",
+            "id": 52145145,
+            "node_id": "MDQ6VXNlcjUyMTQ1MTQ1",
+            "avatar_url": "https://avatars.githubusercontent.com/u/52145145?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/wu-clan",
+            "html_url": "https://github.com/wu-clan",
+            "followers_url": "https://api.github.com/users/wu-clan/followers",
+            "following_url": "https://api.github.com/users/wu-clan/following{/other_user}",
+            "gists_url": "https://api.github.com/users/wu-clan/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/wu-clan/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/wu-clan/subscriptions",
+            "organizations_url": "https://api.github.com/users/wu-clan/orgs",
+            "repos_url": "https://api.github.com/users/wu-clan/repos",
+            "events_url": "https://api.github.com/users/wu-clan/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/wu-clan/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "html_url": "https://github.com/wu-clan/api_key_ui",
+          "description": null,
+          "fork": true,
+          "url": "https://api.github.com/repos/wu-clan/api_key_ui",
+          "forks_url": "https://api.github.com/repos/wu-clan/api_key_ui/forks",
+          "keys_url": "https://api.github.com/repos/wu-clan/api_key_ui/keys{/key_id}",
+          "collaborators_url": "https://api.github.com/repos/wu-clan/api_key_ui/collaborators{/collaborator}",
+          "teams_url": "https://api.github.com/repos/wu-clan/api_key_ui/teams",
+          "hooks_url": "https://api.github.com/repos/wu-clan/api_key_ui/hooks",
+          "issue_events_url": "https://api.github.com/repos/wu-clan/api_key_ui/issues/events{/number}",
+          "events_url": "https://api.github.com/repos/wu-clan/api_key_ui/events",
+          "assignees_url": "https://api.github.com/repos/wu-clan/api_key_ui/assignees{/user}",
+          "branches_url": "https://api.github.com/repos/wu-clan/api_key_ui/branches{/branch}",
+          "tags_url": "https://api.github.com/repos/wu-clan/api_key_ui/tags",
+          "blobs_url": "https://api.github.com/repos/wu-clan/api_key_ui/git/blobs{/sha}",
+          "git_tags_url": "https://api.github.com/repos/wu-clan/api_key_ui/git/tags{/sha}",
+          "git_refs_url": "https://api.github.com/repos/wu-clan/api_key_ui/git/refs{/sha}",
+          "trees_url": "https://api.github.com/repos/wu-clan/api_key_ui/git/trees{/sha}",
+          "statuses_url": "https://api.github.com/repos/wu-clan/api_key_ui/statuses/{sha}",
+          "languages_url": "https://api.github.com/repos/wu-clan/api_key_ui/languages",
+          "stargazers_url": "https://api.github.com/repos/wu-clan/api_key_ui/stargazers",
+          "contributors_url": "https://api.github.com/repos/wu-clan/api_key_ui/contributors",
+          "subscribers_url": "https://api.github.com/repos/wu-clan/api_key_ui/subscribers",
+          "subscription_url": "https://api.github.com/repos/wu-clan/api_key_ui/subscription",
+          "commits_url": "https://api.github.com/repos/wu-clan/api_key_ui/commits{/sha}",
+          "git_commits_url": "https://api.github.com/repos/wu-clan/api_key_ui/git/commits{/sha}",
+          "comments_url": "https://api.github.com/repos/wu-clan/api_key_ui/comments{/number}",
+          "issue_comment_url": "https://api.github.com/repos/wu-clan/api_key_ui/issues/comments{/number}",
+          "contents_url": "https://api.github.com/repos/wu-clan/api_key_ui/contents/{+path}",
+          "compare_url": "https://api.github.com/repos/wu-clan/api_key_ui/compare/{base}...{head}",
+          "merges_url": "https://api.github.com/repos/wu-clan/api_key_ui/merges",
+          "archive_url": "https://api.github.com/repos/wu-clan/api_key_ui/{archive_format}{/ref}",
+          "downloads_url": "https://api.github.com/repos/wu-clan/api_key_ui/downloads",
+          "issues_url": "https://api.github.com/repos/wu-clan/api_key_ui/issues{/number}",
+          "pulls_url": "https://api.github.com/repos/wu-clan/api_key_ui/pulls{/number}",
+          "milestones_url": "https://api.github.com/repos/wu-clan/api_key_ui/milestones{/number}",
+          "notifications_url": "https://api.github.com/repos/wu-clan/api_key_ui/notifications{?since,all,participating}",
+          "labels_url": "https://api.github.com/repos/wu-clan/api_key_ui/labels{/name}",
+          "releases_url": "https://api.github.com/repos/wu-clan/api_key_ui/releases{/id}",
+          "deployments_url": "https://api.github.com/repos/wu-clan/api_key_ui/deployments",
+          "created_at": "2026-12-31T08:37:54Z",
+          "updated_at": "2026-12-31T08:37:55Z",
+          "pushed_at": "2026-12-31T13:50:47Z",
+          "git_url": "git://github.com/wu-clan/api_key_ui.git",
+          "ssh_url": "git@github.com:wu-clan/api_key_ui.git",
+          "clone_url": "https://github.com/wu-clan/api_key_ui.git",
+          "svn_url": "https://github.com/wu-clan/api_key_ui",
+          "homepage": null,
+          "size": 38,
+          "stargazers_count": 0,
+          "watchers_count": 0,
+          "language": null,
+          "has_issues": false,
+          "has_projects": true,
+          "has_downloads": false,
+          "has_wiki": true,
+          "has_pages": false,
+          "has_discussions": false,
+          "forks_count": 0,
+          "mirror_url": null,
+          "archived": false,
+          "disabled": false,
+          "open_issues_count": 0,
+          "license": null,
+          "allow_forking": true,
+          "is_template": false,
+          "web_commit_signoff_required": false,
+          "has_pull_requests": true,
+          "pull_request_creation_policy": "all",
+          "topics": [],
+          "visibility": "public",
+          "forks": 0,
+          "open_issues": 0,
+          "watchers": 0,
+          "default_branch": "master"
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-31T08:37:54Z"
+    },
+    {
+      "id": "31902624652",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190512,
+        "name": "num-scope/helmr-core",
+        "url": "https://api.github.com/repos/num-scope/helmr-core"
+      },
+      "payload": {
+        "repository_id": 1511190512,
+        "push_id": 57571652098,
+        "ref": "refs/heads/main",
+        "head": "0b9aebda51e266ea68f725c6d7578fad99287cd2",
+        "before": "a44d5ad22fda7427e3efb58370623b4d912eb1a1"
+      },
+      "public": true,
+      "created_at": "2026-12-30T14:39:11Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "31902243207",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190512,
+        "name": "num-scope/helmr-core",
+        "url": "https://api.github.com/repos/num-scope/helmr-core"
+      },
+      "payload": {
+        "repository_id": 1511190512,
+        "push_id": 57571207923,
+        "ref": "refs/heads/main",
+        "head": "a44d5ad22fda7427e3efb58370623b4d912eb1a1",
+        "before": "fa564452476c034e932e7aca3685b39b785de6c0"
+      },
+      "public": true,
+      "created_at": "2026-12-30T14:36:26Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "31896975866",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190900,
+        "name": "num-scope/helmr",
+        "url": "https://api.github.com/repos/num-scope/helmr"
+      },
+      "payload": {
+        "repository_id": 1511190900,
+        "push_id": 57488293166,
+        "ref": "refs/heads/main",
+        "head": "9141ed618d05b77cb57a5466afa0b270478ee50c",
+        "before": "dc32587459d50b56d5f24dbc801c2f12362bc8c6"
+      },
+      "public": true,
+      "created_at": "2026-12-30T04:54:02Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
+      "id": "31892823381",
+      "type": "PushEvent",
+      "actor": {
+        "id": 52145145,
+        "login": "wu-clan",
+        "display_login": "wu-clan",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/wu-clan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
+      },
+      "repo": {
+        "id": 1511190900,
+        "name": "num-scope/helmr",
+        "url": "https://api.github.com/repos/num-scope/helmr"
+      },
+      "payload": {
+        "repository_id": 1511190900,
+        "push_id": 57484471049,
+        "ref": "refs/heads/main",
+        "head": "dc32587459d50b56d5f24dbc801c2f12362bc8c6",
+        "before": "9bc5c0e39627882fd566f92a70d8b3deca9ebd89"
+      },
+      "public": true,
+      "created_at": "2026-12-30T04:22:33Z",
+      "org": {
+        "id": 292966555,
+        "login": "num-scope",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/num-scope",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
+      }
+    },
+    {
       "id": "31852398138",
       "type": "PushEvent",
       "actor": {
@@ -13449,602 +14409,7 @@
         "url": "https://api.github.com/orgs/num-scope",
         "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
       }
-    },
-    {
-      "id": "31706259414",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1511190900,
-        "name": "num-scope/helmr",
-        "url": "https://api.github.com/repos/num-scope/helmr"
-      },
-      "payload": {
-        "repository_id": 1511190900,
-        "push_id": 57161800730,
-        "ref": "refs/heads/main",
-        "head": "0ee05cfacaae774c8729f83d7d9f20459a01dc91",
-        "before": "4721622f2732280992c0bbc38e4943a61c5ccbf4"
-      },
-      "public": true,
-      "created_at": "2026-12-28T15:14:07Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31700176514",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1511190900,
-        "name": "num-scope/helmr",
-        "url": "https://api.github.com/repos/num-scope/helmr"
-      },
-      "payload": {
-        "repository_id": 1511190900,
-        "push_id": 57265128507,
-        "ref": "refs/heads/main",
-        "head": "b664791384dc37b106947a31ca4d3b913fde7d3a",
-        "before": "1a0416932c4d0aa8cbecb1941316f84534926091"
-      },
-      "public": true,
-      "created_at": "2026-12-29T03:04:44Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31691429808",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1511190900,
-        "name": "num-scope/helmr",
-        "url": "https://api.github.com/repos/num-scope/helmr"
-      },
-      "payload": {
-        "repository_id": 1511190900,
-        "push_id": 57344290233,
-        "ref": "refs/heads/main",
-        "head": "9eccda27114800b3b1fc011fa07446dc12fb3e8e",
-        "before": "d07590306281b5bc9ac0d4a108e3921baf832ac8"
-      },
-      "public": true,
-      "created_at": "2026-12-29T12:38:17Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31671346677",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 747484271,
-        "name": "fastapi-practices/fastapi-oauth20",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-oauth20"
-      },
-      "payload": {
-        "repository_id": 747484271,
-        "push_id": 57307778198,
-        "ref": "refs/heads/master",
-        "head": "f2a2333bfa19428efaa63cdab352efea88929e1a",
-        "before": "b9e47d2f99f0db472400eacb2e362b767edf2bc5"
-      },
-      "public": true,
-      "created_at": "2026-12-29T08:32:41Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "31669154039",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1511190512,
-        "name": "num-scope/helmr-core",
-        "url": "https://api.github.com/repos/num-scope/helmr-core"
-      },
-      "payload": {
-        "repository_id": 1511190512,
-        "push_id": 57075898985,
-        "ref": "refs/heads/main",
-        "head": "cfc27eab06d35452258897f5ac56ee69f7a05707",
-        "before": "0877fa7e952e6ed14ca3b3d9342c9eed22e9c092"
-      },
-      "public": true,
-      "created_at": "2026-12-28T05:20:15Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31667506626",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1511190900,
-        "name": "num-scope/helmr",
-        "url": "https://api.github.com/repos/num-scope/helmr"
-      },
-      "payload": {
-        "repository_id": 1511190900,
-        "push_id": 57262499979,
-        "ref": "refs/heads/main",
-        "head": "7435107a12f0b145b5c61cf303781dee9323ce88",
-        "before": "0ee05cfacaae774c8729f83d7d9f20459a01dc91"
-      },
-      "public": true,
-      "created_at": "2026-12-29T02:44:00Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31663919407",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1511190512,
-        "name": "num-scope/helmr-core",
-        "url": "https://api.github.com/repos/num-scope/helmr-core"
-      },
-      "payload": {
-        "repository_id": 1511190512,
-        "push_id": 57258767948,
-        "ref": "refs/heads/main",
-        "head": "7e11c1766f0d47e42f94b9b65e1f363f5dd0c7d2",
-        "before": "ffaaaa5fe0e0ab2d72615be3e251535c6d6317ce"
-      },
-      "public": true,
-      "created_at": "2026-12-29T02:14:38Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31650401767",
-      "type": "CreateEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1256977758,
-        "name": "num-scope/kegel-reminder",
-        "url": "https://api.github.com/repos/num-scope/kegel-reminder"
-      },
-      "payload": {
-        "ref": "ops/release-scope-ip5dfzq",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/ops/release-scope-ip5dfzq",
-        "master_branch": "master",
-        "description": "一个按时提醒你提肛的桌面应用",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-28T02:24:53Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31640077248",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1345807646,
-        "name": "fastapi-practices/fba-buddy",
-        "url": "https://api.github.com/repos/fastapi-practices/fba-buddy"
-      },
-      "payload": {
-        "repository_id": 1345807646,
-        "push_id": 56975589151,
-        "ref": "refs/heads/master",
-        "head": "47f5ab9bc3ddf773d2d404fd03d874fef662c351",
-        "before": "61f10422a07c99b544b0d108f91c0e0e5849bc31"
-      },
-      "public": true,
-      "created_at": "2026-12-27T15:54:41Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "31633701705",
-      "type": "DeleteEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1256977758,
-        "name": "num-scope/kegel-reminder",
-        "url": "https://api.github.com/repos/num-scope/kegel-reminder"
-      },
-      "payload": {
-        "ref": "ops/release-scope-ip5dfzq",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/ops/release-scope-ip5dfzq",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-28T02:25:29Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31631519503",
-      "type": "CreateEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1256977758,
-        "name": "num-scope/kegel-reminder",
-        "url": "https://api.github.com/repos/num-scope/kegel-reminder"
-      },
-      "payload": {
-        "ref": "feat/private-release-delivery",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/feat/private-release-delivery",
-        "master_branch": "master",
-        "description": "一个按时提醒你提肛的桌面应用",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-28T02:09:29Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31618154442",
-      "type": "CreateEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 909311482,
-        "name": "fastapi-practices/fastapi-best-architecture-ui",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture-ui"
-      },
-      "payload": {
-        "ref": "chore/sync-ai-buddy-lockfile",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/chore/sync-ai-buddy-lockfile",
-        "master_branch": "master",
-        "description": "FastAPI Best Architecture front-end implementation built on Vben Admin Antdv-next",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-27T12:55:39Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "31616433953",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1511190900,
-        "name": "num-scope/helmr",
-        "url": "https://api.github.com/repos/num-scope/helmr"
-      },
-      "payload": {
-        "repository_id": 1511190900,
-        "push_id": 56950395345,
-        "ref": "refs/heads/main",
-        "head": "7e107d244daa5fcf64d581fe35dd4fa646797a4f",
-        "before": "615c44963ebc42c8ed86af51b759a445b7627bb2"
-      },
-      "public": true,
-      "created_at": "2026-12-27T12:39:50Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31594087735",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1359059313,
-        "name": "fastapi-practices/ai-buddy-ui",
-        "url": "https://api.github.com/repos/fastapi-practices/ai-buddy-ui"
-      },
-      "payload": {
-        "repository_id": 1359059313,
-        "push_id": 56955827415,
-        "ref": "refs/heads/master",
-        "head": "0de0473bf2914d472ddf4f8c8ac0980086eab415",
-        "before": "9414e8674a95f5931e7b4495a95d81e840a6f99a"
-      },
-      "public": true,
-      "created_at": "2026-12-27T13:23:06Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "31594030901",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1511190900,
-        "name": "num-scope/helmr",
-        "url": "https://api.github.com/repos/num-scope/helmr"
-      },
-      "payload": {
-        "repository_id": 1511190900,
-        "push_id": 56952194833,
-        "ref": "refs/heads/main",
-        "head": "b1fffd04f69020f2e95a240745da6f3000fe1910",
-        "before": "7e107d244daa5fcf64d581fe35dd4fa646797a4f"
-      },
-      "public": true,
-      "created_at": "2026-12-27T12:54:20Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31592496110",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1511190512,
-        "name": "num-scope/helmr-core",
-        "url": "https://api.github.com/repos/num-scope/helmr-core"
-      },
-      "payload": {
-        "repository_id": 1511190512,
-        "push_id": 57161768787,
-        "ref": "refs/heads/main",
-        "head": "ffaaaa5fe0e0ab2d72615be3e251535c6d6317ce",
-        "before": "a714eb285d461aa3fa315277ceba5dc091b22d20"
-      },
-      "public": true,
-      "created_at": "2026-12-28T15:13:56Z",
-      "org": {
-        "id": 292966555,
-        "login": "num-scope",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/num-scope",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292966555?"
-      }
-    },
-    {
-      "id": "31581774447",
-      "type": "PushEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 1345785947,
-        "name": "fastapi-practices/ai_buddy",
-        "url": "https://api.github.com/repos/fastapi-practices/ai_buddy"
-      },
-      "payload": {
-        "repository_id": 1345785947,
-        "push_id": 56942838751,
-        "ref": "refs/heads/master",
-        "head": "bcfc6a1139d0fcf06b2cb73e01bc5aa1866b5f36",
-        "before": "6b899ce9fa5c10dd1832ec932d1767094c681104"
-      },
-      "public": true,
-      "created_at": "2026-12-27T11:38:10Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
-    },
-    {
-      "id": "31554140225",
-      "type": "DeleteEvent",
-      "actor": {
-        "id": 52145145,
-        "login": "wu-clan",
-        "display_login": "wu-clan",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/wu-clan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/52145145?"
-      },
-      "repo": {
-        "id": 909311482,
-        "name": "fastapi-practices/fastapi-best-architecture-ui",
-        "url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture-ui"
-      },
-      "payload": {
-        "ref": "chore/sync-ai-buddy-lockfile",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/chore/sync-ai-buddy-lockfile",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-27T13:08:43Z",
-      "org": {
-        "id": 131736279,
-        "login": "fastapi-practices",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/fastapi-practices",
-        "avatar_url": "https://avatars.githubusercontent.com/u/131736279?"
-      }
     }
   ],
-  "updated_at": "2026-12-31T04:57:33.190Z"
+  "updated_at": "2027-01-01T05:18:44.758Z"
 }
